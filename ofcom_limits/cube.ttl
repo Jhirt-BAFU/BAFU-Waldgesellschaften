@@ -1,0 +1,304 @@
+@prefix cube: <https://cube.link/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix limit_bakom: <https://communication.ld.admin.ch/ofcom/test_target/> .
+@prefix meta: <https://cube.link/meta/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <http://schema.org/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1> a void:Dataset,
+        schema:Dataset,
+        dcat:Dataset,
+        cube:Cube ;
+    dct:accrualPeriodicity <http://publications.europe.eu/resource/authority/frequency/ANNUAL> ;
+    dct:creator <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> ;
+    dct:identifier "target_ofcom" ;
+    schema:contactPoint [ a schema:ContactPoint ;
+            schema:email "nick.eichmann@bakom.admin.ch"^^<http://www.w3.org/2001/XMLSchema#string> ;
+            schema:name "Bundesamt für Kommunikation"^^<http://www.w3.org/2001/XMLSchema#string> ] ;
+    schema:contributor <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> ;
+    schema:creativeWorkStatus <https://ld.admin.ch/vocabulary/CreativeWorkStatus/Draft> ;
+    schema:creator <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> ;
+    schema:dateCreated "2025-02-19"^^<http://www.w3.org/2001/XMLSchema#date> ;
+    schema:dateModified "2025-02-19T15:31:09+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:datePublished "2025-02-19"^^<http://www.w3.org/2001/XMLSchema#date> ;
+    schema:description "Ein Beispiel Cube des BAKOM mit einfachem limit value"@de,
+        "An example Cube ot the OFCOM with a limit value"@en,
+        "Un exemple de Cube avec une valeur cible de l'OFCOM"@fr,
+        "Un esempio di Cube con un valore obiettivo di OFCOM"@it ;
+    schema:name "TEST FOR LIMITS BAKOM - Anzahl Minuten relevanter regionaler Informationen nach Sender"@de,
+        "TEST FOR LIMITS BAKOM - Number of minutes of relevant regional information by tv station"@en,
+        "TEST FOR LIMITS BAKOM"@fr,
+        "TEST FOR LIMITS BAKOM"@it ;
+    schema:publisher <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> ;
+    schema:version 1 ;
+    schema:workExample <https://ld.admin.ch/application/visualize> ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:fn "Bundesamt für Kommunikation"^^<http://www.w3.org/2001/XMLSchema#string> ;
+            vcard:hasEmail "nick.eichmann@bakom.admin.ch"^^<http://www.w3.org/2001/XMLSchema#string> ] ;
+    cube:observationConstraint <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/shape> ;
+    cube:observationSet <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/ObservationSet> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/ObservationSet> a cube:ObservationSet ;
+    cube:observation <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Canal%209>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Canal%20Alpha>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Kanal%209>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_L%C3%A9man%20Bleu>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_TV%20S%C3%BCdostschweiz>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_TVO>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Tele%201>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Tele%20B%C3%A4rn>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Tele%20Bielingue>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Tele%20M1>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Tele%20Ticino>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Tele%20Top>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Telebasel>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_la%20t%C3%A9l%C3%A9>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Canal%209>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Canal%20Alpha>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Kanal%209>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_L%C3%A9man%20Bleu>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_TV%20S%C3%BCdostschweiz>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_TVO>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Tele%201>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Tele%20B%C3%A4rn>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Tele%20Bielingue>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Tele%20M1>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Tele%20Ticino>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Tele%20Top>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Telebasel>,
+        <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_la%20t%C3%A9l%C3%A9> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Canal%209> a cube:Observation ;
+    limit_bakom:minutes "295.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_9> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2020> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Canal%20Alpha> a cube:Observation ;
+    limit_bakom:minutes "303.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_11> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2020> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Kanal%209> a cube:Observation ;
+    limit_bakom:minutes "302.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_10> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2020> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_L%C3%A9man%20Bleu> a cube:Observation ;
+    limit_bakom:minutes "908.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_14> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2020> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_TV%20S%C3%BCdostschweiz> a cube:Observation ;
+    limit_bakom:minutes "227.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_7> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2020> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_TVO> a cube:Observation ;
+    limit_bakom:minutes ""^^cube:Undefined ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_2> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2020> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Tele%201> a cube:Observation ;
+    limit_bakom:minutes "148.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_3> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2020> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Tele%20B%C3%A4rn> a cube:Observation ;
+    limit_bakom:minutes "73.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_1> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2020> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Tele%20Bielingue> a cube:Observation ;
+    limit_bakom:minutes "250.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_8> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2020> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Tele%20M1> a cube:Observation ;
+    limit_bakom:minutes "155.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_4> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2020> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Tele%20Ticino> a cube:Observation ;
+    limit_bakom:minutes "520.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_13> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2020> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Tele%20Top> a cube:Observation ;
+    limit_bakom:minutes "212.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_6> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2020> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_Telebasel> a cube:Observation ;
+    limit_bakom:minutes "166.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_5> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2020> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2020_la%20t%C3%A9l%C3%A9> a cube:Observation ;
+    limit_bakom:minutes "342.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_12> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2020> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Canal%209> a cube:Observation ;
+    limit_bakom:minutes "368.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_9> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2022> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Canal%20Alpha> a cube:Observation ;
+    limit_bakom:minutes "262.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_11> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2022> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Kanal%209> a cube:Observation ;
+    limit_bakom:minutes "316.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_10> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2022> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_L%C3%A9man%20Bleu> a cube:Observation ;
+    limit_bakom:minutes "704.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_14> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2022> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_TV%20S%C3%BCdostschweiz> a cube:Observation ;
+    limit_bakom:minutes "230.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_7> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2022> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_TVO> a cube:Observation ;
+    limit_bakom:minutes ""^^cube:Undefined ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_2> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2022> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Tele%201> a cube:Observation ;
+    limit_bakom:minutes "285.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_3> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2022> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Tele%20B%C3%A4rn> a cube:Observation ;
+    limit_bakom:minutes "174.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_1> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2022> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Tele%20Bielingue> a cube:Observation ;
+    limit_bakom:minutes "368.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_8> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2022> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Tele%20M1> a cube:Observation ;
+    limit_bakom:minutes "243.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_4> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2022> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Tele%20Ticino> a cube:Observation ;
+    limit_bakom:minutes "579.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_13> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2022> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Tele%20Top> a cube:Observation ;
+    limit_bakom:minutes "168.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_6> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2022> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_Telebasel> a cube:Observation ;
+    limit_bakom:minutes "279.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_5> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2022> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/observation/2022_la%20t%C3%A9l%C3%A9> a cube:Observation ;
+    limit_bakom:minutes "363.0"^^<http://www.w3.org/2001/XMLSchema#float> ;
+    limit_bakom:station <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_12> ;
+    limit_bakom:year <https://ld.admin.ch/time/year/2022> ;
+    cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> .
+
+<https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/shape> a sh:NodeShape,
+        cube:Constraint ;
+    sh:closed true ;
+    sh:property [ sh:in ( cube:Observation ) ;
+            sh:nodeKind sh:IRI ;
+            sh:path rdf:type ],
+        [ a cube:MeasureDimension ;
+            qudt:hasUnit unit:MIN ;
+            qudt:scaleType qudt:RatioScale ;
+            schema:description "EMinuten relevanter regionaler Informationen"@de,
+                "Minutes of relevant regional information"@en,
+                "Minutes of relevant regional information"@fr,
+                "Minutes of relevant regional information"@it ;
+            schema:name "Minuten relevanter regionaler Informationen"@de,
+                "Minutes of relevant regional information"@en,
+                "Minutes of relevant regional information"@fr,
+                "Minutes of relevant regional information"@it ;
+            sh:max 9.08e+02 ;
+            sh:maxCount 1 ;
+            sh:min 7.3e+01 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:path limit_bakom:minutes ;
+            meta:annotation [ a meta:Limit ;
+                    schema:name "Richtwert für regionale Informationen"@de,
+                        "Target Value for regional information"@en,
+                        "Target Value for regional information"@fr,
+                        "Target Value for regional information"@it ;
+                    schema:value 150 ] ],
+        [ a cube:KeyDimension ;
+            qudt:scaleType qudt:OrdinalScale ;
+            schema:description "Jahr der Erhebung"@de ;
+            schema:name "Jahr"@de,
+                "Year"@en,
+                "An"@fr,
+                "Anno"@it ;
+            sh:in ( <https://ld.admin.ch/time/year/2020> <https://ld.admin.ch/time/year/2022> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path limit_bakom:year ],
+        [ a cube:KeyDimension ;
+            qudt:scaleType qudt:NominalScale ;
+            schema:description "TV Sender"@de,
+                "Station"@en,
+                "Émetteur"@fr,
+                "Stazione"@it ;
+            schema:name "Sender"@de,
+                "Station"@en,
+                "Émetteur"@fr,
+                "Stazione"@it ;
+            sh:in ( <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_1> <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_2> <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_3> <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_4> <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_5> <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_6> <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_7> <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_8> <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_9> <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_10> <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_11> <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_12> <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_13> <https://ld.admin.ch/cube/dimension/licenced_regional_tv/konzTV_14> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path limit_bakom:station ],
+        [ sh:in ( <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> ) ;
+            sh:nodeKind sh:IRI ;
+            sh:path cube:observedBy ] .
+
