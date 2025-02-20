@@ -23,8 +23,10 @@ stages:          # List of stages for jobs, and their order of execution
 build-job:       # This job runs in the build stage, which runs first.
   stage: build
   script:
-    - echo "Installing pylindas..."
+    - echo "Installing dependencies..."
     - pip install pylindas -U
+    - pip install pandas
+    - pip install PyYAML
     - echo "pylindas installed."
 
 deploy-job:      # This job runs in the deploy stage.
