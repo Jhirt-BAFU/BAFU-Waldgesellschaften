@@ -25,8 +25,6 @@ build-job:       # This job runs in the build stage, which runs first.
   script:
     - echo "Installing dependencies..."
     - pip install pylindas -U
-    - pip install pandas
-    - pip install PyYAML
     - echo "pylindas installed."
 
 deploy-job:      # This job runs in the deploy stage.
@@ -34,5 +32,5 @@ deploy-job:      # This job runs in the deploy stage.
   environment: TEST
   script:
     - echo "Deploying application..."
-    - python main.py
+    - python3 main.py
     - echo "Application successfully deployed."
