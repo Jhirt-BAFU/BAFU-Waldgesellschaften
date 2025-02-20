@@ -17,20 +17,15 @@
 # https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/ci/templates/Getting-Started.gitlab-ci.yml
 image: python:3.11
 stages:          # List of stages for jobs, and their order of execution
-  - build
   - deploy
 
-build-job:       # This job runs in the build stage, which runs first.
-  stage: build
-  script:
-    - echo "Installing dependencies..."
-    - pip install pylindas -U
-    - echo "pylindas installed."
 
 deploy-job:      # This job runs in the deploy stage.
   stage: deploy  
   environment: TEST
   script:
-    - echo "Deploying application..."
+    - echo "Installing dependencies..."
+    - pip install pylindas -U
+    - echo "Dependencies installed... Check for cubes..."
     - python3 main.py
-    - echo "Application successfully deployed."
+    - echo "Check sucessful."
