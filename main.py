@@ -17,7 +17,7 @@ def check_and_upload(cube_uri: str, dir_path: str, environment: str) -> None:
         with open(dir_path + "/description.yaml", encoding="utf-8") as file:
             description = yaml.safe_load(file)
 
-        cube = Cube(dataframe=data, cube_yaml=description, environment="TEST", local=True)
+        cube = Cube(dataframe=data, cube_yaml=description, environment=environment, local=True)
         cube.prepare_data().write_cube().write_observations().write_shape()
 
         valid, text = cube.validate()
@@ -44,4 +44,5 @@ def main(environment: str):
 
 if __name__ == "__main__":
     environment = os.getenv("CI_ENVIRONMENT_NAME")
+    print(environment)
     main(environment)
