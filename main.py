@@ -23,19 +23,21 @@ def check_and_upload(cube_uri: str, dir_path: str) -> None:
         valid, text = cube.validate()
         if valid:
             cube.serialize(dir_path + "/cube.ttl")
-            upload.upload_ttl(
-                filename=dir_path + "/cube.ttl", db_file="lindas.ini",
-                environment="TEST", graph_uri="https://lindas.admin.ch/foentest/pipeline-dev-testing"
-            )
+            # upload.upload_ttl(
+            #     filename=dir_path + "/cube.ttl", db_file="something.ini",
+            #     environment="TEST", graph_uri="https://lindas.admin.ch/foentest/pipeline-dev-testing"
+            # )
         else:
             print(f"No upload for <{cube_uri}> happened. Cube was not valid:\n{text}")
 
 
 def main():
     cube_uris = ["https://environment.ld.admin.ch/foen/test_target/cube/target_1/1",
-                 "https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1"]
+                 "https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1",
+                 "https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1"]
     cube_dirs = ["./co2_limits",
-                 "./ofcom_limits"]
+                 "./ofcom_limits",
+                 "./mfm-u_limits"]
 
     for cb_r, cb_dr in zip(cube_uris, cube_dirs):
         check_and_upload(cb_r, cb_dr)
