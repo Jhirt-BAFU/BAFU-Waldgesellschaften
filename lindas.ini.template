@@ -1,4 +1,9 @@
 [TEST]
-endpoint=https://stardog-test.cluster.ldbar.ch
+endpoint=@@ENDPOINT@@
+username=@@USERNAME@@
+password=@@PASSWORD@@
+
+[INT]
+endpoint=@@ENDPOINT@@
 username=@@USERNAME@@
 password=@@PASSWORD@@
