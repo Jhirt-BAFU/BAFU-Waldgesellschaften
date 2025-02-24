@@ -22,7 +22,7 @@ stages:          # List of stages for jobs, and their order of execution
 
 deploy-job:      # This job runs in the deploy stage.
   stage: deploy  
-  environment: INT
+  environment: TEST
   script:
     - sed -e 's/@@USERNAME@@/'$USERNAME'/' -e 's/@@PASSWORD@@/'$PASSWORD'/' lindas.ini.template > lindas.ini
     - echo "Installing dependencies..."
