@@ -7,6 +7,7 @@
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix schema: <http://schema.org/> .
 @prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix time: <http://www.w3.org/2006/time#> .
 @prefix unit: <http://qudt.org/vocab/unit/> .
 @prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
 @prefix void: <http://rdfs.org/ns/void#> .
@@ -25,7 +26,7 @@
     schema:creativeWorkStatus <https://ld.admin.ch/vocabulary/CreativeWorkStatus/Draft> ;
     schema:creator <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> ;
     schema:dateCreated "2025-02-19"^^<http://www.w3.org/2001/XMLSchema#date> ;
-    schema:dateModified "2025-02-26T09:13:33+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:dateModified "2025-02-26T09:54:31+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:datePublished "2025-02-26"^^<http://www.w3.org/2001/XMLSchema#date> ;
     schema:description "Ein Beispiel Cube des BAKOM mit einfachem limit value"@de,
         "An example Cube ot the OFCOM with a limit value"@en,
@@ -245,9 +246,23 @@
 <https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1/shape> a sh:NodeShape,
         cube:Constraint ;
     sh:closed true ;
-    sh:property [ sh:in ( <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> ) ;
+    sh:property [ sh:in ( cube:Observation ) ;
             sh:nodeKind sh:IRI ;
-            sh:path cube:observedBy ],
+            sh:path rdf:type ],
+        [ a cube:KeyDimension ;
+            qudt:scaleType qudt:OrdinalScale ;
+            schema:description "Jahr der Erhebung"@de ;
+            schema:name "Jahr"@de,
+                "Year"@en,
+                "An"@fr,
+                "Anno"@it ;
+            sh:in ( <https://ld.admin.ch/time/year/2020> <https://ld.admin.ch/time/year/2022> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path limit_bakom:year ;
+            meta:dataKind [ a time:GeneralDateTimeDescription ;
+                    time:unitType time:unitYear ] ],
         [ a cube:KeyDimension ;
             qudt:scaleType qudt:NominalScale ;
             schema:description "TV Sender"@de,
@@ -263,21 +278,9 @@
             sh:minCount 1 ;
             sh:nodeKind sh:IRI ;
             sh:path limit_bakom:station ],
-        [ sh:in ( cube:Observation ) ;
+        [ sh:in ( <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-kommunikation-bakom> ) ;
             sh:nodeKind sh:IRI ;
-            sh:path rdf:type ],
-        [ a cube:KeyDimension ;
-            qudt:scaleType qudt:OrdinalScale ;
-            schema:description "Jahr der Erhebung"@de ;
-            schema:name "Jahr"@de,
-                "Year"@en,
-                "An"@fr,
-                "Anno"@it ;
-            sh:in ( <https://ld.admin.ch/time/year/2020> <https://ld.admin.ch/time/year/2022> ) ;
-            sh:maxCount 1 ;
-            sh:minCount 1 ;
-            sh:nodeKind sh:IRI ;
-            sh:path limit_bakom:year ],
+            sh:path cube:observedBy ],
         [ a cube:MeasureDimension ;
             qudt:hasUnit unit:MIN ;
             qudt:scaleType qudt:RatioScale ;

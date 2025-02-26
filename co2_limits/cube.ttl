@@ -7,6 +7,7 @@
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix schema: <http://schema.org/> .
 @prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix time: <http://www.w3.org/2006/time#> .
 @prefix unit: <http://qudt.org/vocab/unit/> .
 @prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
 @prefix void: <http://rdfs.org/ns/void#> .
@@ -25,7 +26,7 @@
     schema:creativeWorkStatus <https://ld.admin.ch/vocabulary/CreativeWorkStatus/Draft> ;
     schema:creator <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     schema:dateCreated "2024-11-26"^^<http://www.w3.org/2001/XMLSchema#date> ;
-    schema:dateModified "2025-02-26T09:13:32+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:dateModified "2025-02-26T09:54:30+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:datePublished "2025-02-26"^^<http://www.w3.org/2001/XMLSchema#date> ;
     schema:description "Ein Beispiel Cube mit einem Zielwert"@de,
         "An example Cube with a target value"@en,
@@ -594,18 +595,6 @@
         cube:Constraint ;
     sh:closed true ;
     sh:property [ a cube:KeyDimension ;
-            qudt:scaleType qudt:OrdinalScale ;
-            schema:description "Jahr der Erhebung"@de ;
-            schema:name "Jahr"@de,
-                "Year"@en,
-                "An"@fr,
-                "Anno"@it ;
-            sh:in ( <https://ld.admin.ch/time/year/1990> <https://ld.admin.ch/time/year/1991> <https://ld.admin.ch/time/year/1992> <https://ld.admin.ch/time/year/1993> <https://ld.admin.ch/time/year/1994> <https://ld.admin.ch/time/year/1995> <https://ld.admin.ch/time/year/1996> <https://ld.admin.ch/time/year/1997> <https://ld.admin.ch/time/year/1998> <https://ld.admin.ch/time/year/1999> <https://ld.admin.ch/time/year/2000> <https://ld.admin.ch/time/year/2001> <https://ld.admin.ch/time/year/2002> <https://ld.admin.ch/time/year/2003> <https://ld.admin.ch/time/year/2004> <https://ld.admin.ch/time/year/2005> <https://ld.admin.ch/time/year/2006> <https://ld.admin.ch/time/year/2007> <https://ld.admin.ch/time/year/2008> <https://ld.admin.ch/time/year/2009> <https://ld.admin.ch/time/year/2010> <https://ld.admin.ch/time/year/2011> <https://ld.admin.ch/time/year/2012> <https://ld.admin.ch/time/year/2013> <https://ld.admin.ch/time/year/2014> <https://ld.admin.ch/time/year/2015> <https://ld.admin.ch/time/year/2016> <https://ld.admin.ch/time/year/2017> <https://ld.admin.ch/time/year/2018> <https://ld.admin.ch/time/year/2019> <https://ld.admin.ch/time/year/2020> <https://ld.admin.ch/time/year/2021> <https://ld.admin.ch/time/year/2022> <https://ld.admin.ch/time/year/2023> ) ;
-            sh:maxCount 1 ;
-            sh:minCount 1 ;
-            sh:nodeKind sh:IRI ;
-            sh:path limit_1:year ],
-        [ a cube:KeyDimension ;
             qudt:scaleType qudt:NominalScale ;
             schema:description "Energieträger der Objekte"@de,
                 "Energy source"@en,
@@ -620,26 +609,9 @@
             sh:minCount 1 ;
             sh:nodeKind sh:IRI ;
             sh:path limit_1:energySource ],
-        [ a cube:MeasureDimension ;
-            qudt:hasUnit unit:MegaTONNE ;
-            qudt:scaleType qudt:RatioScale ;
-            schema:description "gerundete emissionen von CO2 in Millionen Tonnen"@de,
-                "rounded emissions of CO2 in millions of tonnes"@en,
-                "arrondies emissions de CO2 en millions de tonnes"@fr,
-                "arrondite emissioni di CO2 in milioni di tonnellate"@it ;
-            schema:name "CO2-Emissionen (gerundet)"@de,
-                "CO2 Emissions (rounded)"@en,
-                "CO2-Emissions (rounde)"@fr,
-                "Emissioni di CO2 (arrotondati)"@it ;
-            sh:max 2.3849e+01 ;
-            sh:maxCount 1 ;
-            sh:min 1.3656e+01 ;
-            sh:minCount 1 ;
-            sh:nodeKind sh:Literal ;
-            sh:path limit_1:roundedCO2Emissions ],
-        [ sh:in ( cube:Observation ) ;
+        [ sh:in ( <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ) ;
             sh:nodeKind sh:IRI ;
-            sh:path rdf:type ],
+            sh:path cube:observedBy ],
         [ a cube:MeasureDimension ;
             qudt:hasUnit unit:MegaTONNE ;
             qudt:scaleType qudt:RatioScale ;
@@ -658,14 +630,25 @@
             sh:nodeKind sh:Literal ;
             sh:path limit_1:co2Emissions ;
             meta:annotation [ a meta:Limit ;
-                    schema:name "Richtwert 2021 für Brennstoffe"@de,
-                        "target value for thermal fuel 2021"@en,
-                        "valeur cible pour le combustible thermique 2021"@fr,
-                        "valore obiettivo per il combustibile termico 2021"@it ;
-                    schema:value 1.568392e+01 ;
+                    schema:name "Richtwert 2012 für Brennstoffe"@de,
+                        "target value for thermal fuel 2012"@en,
+                        "valeur cible pour le combustible thermique 2012"@fr,
+                        "valore obiettivo per il combustibile termico 2012"@it ;
+                    schema:value 1.849298e+01 ;
                     meta:annotationContext [ sh:hasValue <https://mock.ld.admin.ch/energySource/01> ;
                             sh:path limit_1:energySource ],
-                        [ sh:hasValue <https://ld.admin.ch/time/year/2021> ;
+                        [ sh:hasValue <https://ld.admin.ch/time/year/2012> ;
+                            sh:path limit_1:year ] ],
+                [ a meta:Limit ;
+                    schema:maxValue 1.82589e+01 ;
+                    schema:minValue 1.779072e+01 ;
+                    schema:name "Richtwertbande 2014 für Brennstoffe"@de,
+                        "target value range for thermal fuel 2014"@en,
+                        "bande de valeurs cibles pour le combustible thermique 2014"@fr,
+                        "bande di valori obiettivo per il combustibile termico 2014"@it ;
+                    meta:annotationContext [ sh:hasValue <https://mock.ld.admin.ch/energySource/01> ;
+                            sh:path limit_1:energySource ],
+                        [ sh:hasValue <https://ld.admin.ch/time/year/2014> ;
                             sh:path limit_1:year ] ],
                 [ a meta:Limit ;
                     schema:maxValue 1.779072e+01 ;
@@ -674,32 +657,52 @@
                         "target value range for thermal fuel 2016"@en,
                         "bande de valeurs cibles pour le combustible thermique 2016"@fr,
                         "bande di valori obiettivo per il combustibile termico 2016"@it ;
-                    meta:annotationContext [ sh:hasValue <https://ld.admin.ch/time/year/2016> ;
-                            sh:path limit_1:year ],
-                        [ sh:hasValue <https://mock.ld.admin.ch/energySource/01> ;
-                            sh:path limit_1:energySource ] ],
+                    meta:annotationContext [ sh:hasValue <https://mock.ld.admin.ch/energySource/01> ;
+                            sh:path limit_1:energySource ],
+                        [ sh:hasValue <https://ld.admin.ch/time/year/2016> ;
+                            sh:path limit_1:year ] ],
                 [ a meta:Limit ;
-                    schema:name "Richtwert 2012 für Brennstoffe"@de,
-                        "target value for thermal fuel 2012"@en,
-                        "valeur cible pour le combustible thermique 2012"@fr,
-                        "valore obiettivo per il combustibile termico 2012"@it ;
-                    schema:value 1.849298e+01 ;
-                    meta:annotationContext [ sh:hasValue <https://ld.admin.ch/time/year/2012> ;
-                            sh:path limit_1:year ],
-                        [ sh:hasValue <https://mock.ld.admin.ch/energySource/01> ;
-                            sh:path limit_1:energySource ] ],
-                [ a meta:Limit ;
-                    schema:maxValue 1.82589e+01 ;
-                    schema:minValue 1.779072e+01 ;
-                    schema:name "Richtwertbande 2014 für Brennstoffe"@de,
-                        "target value range for thermal fuel 2014"@en,
-                        "bande de valeurs cibles pour le combustible thermique 2014"@fr,
-                        "bande di valori obiettivo per il combustibile termico 2014"@it ;
-                    meta:annotationContext [ sh:hasValue <https://ld.admin.ch/time/year/2014> ;
-                            sh:path limit_1:year ],
-                        [ sh:hasValue <https://mock.ld.admin.ch/energySource/01> ;
-                            sh:path limit_1:energySource ] ] ],
-        [ sh:in ( <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ) ;
+                    schema:name "Richtwert 2021 für Brennstoffe"@de,
+                        "target value for thermal fuel 2021"@en,
+                        "valeur cible pour le combustible thermique 2021"@fr,
+                        "valore obiettivo per il combustibile termico 2021"@it ;
+                    schema:value 1.568392e+01 ;
+                    meta:annotationContext [ sh:hasValue <https://mock.ld.admin.ch/energySource/01> ;
+                            sh:path limit_1:energySource ],
+                        [ sh:hasValue <https://ld.admin.ch/time/year/2021> ;
+                            sh:path limit_1:year ] ] ],
+        [ a cube:MeasureDimension ;
+            qudt:hasUnit unit:MegaTONNE ;
+            qudt:scaleType qudt:RatioScale ;
+            schema:description "gerundete emissionen von CO2 in Millionen Tonnen"@de,
+                "rounded emissions of CO2 in millions of tonnes"@en,
+                "arrondies emissions de CO2 en millions de tonnes"@fr,
+                "arrondite emissioni di CO2 in milioni di tonnellate"@it ;
+            schema:name "CO2-Emissionen (gerundet)"@de,
+                "CO2 Emissions (rounded)"@en,
+                "CO2-Emissions (rounde)"@fr,
+                "Emissioni di CO2 (arrotondati)"@it ;
+            sh:max 2.3849e+01 ;
+            sh:maxCount 1 ;
+            sh:min 1.3656e+01 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:path limit_1:roundedCO2Emissions ],
+        [ a cube:KeyDimension ;
+            qudt:scaleType qudt:OrdinalScale ;
+            schema:description "Jahr der Erhebung"@de ;
+            schema:name "Jahr"@de,
+                "Year"@en,
+                "An"@fr,
+                "Anno"@it ;
+            sh:in ( <https://ld.admin.ch/time/year/1990> <https://ld.admin.ch/time/year/1991> <https://ld.admin.ch/time/year/1992> <https://ld.admin.ch/time/year/1993> <https://ld.admin.ch/time/year/1994> <https://ld.admin.ch/time/year/1995> <https://ld.admin.ch/time/year/1996> <https://ld.admin.ch/time/year/1997> <https://ld.admin.ch/time/year/1998> <https://ld.admin.ch/time/year/1999> <https://ld.admin.ch/time/year/2000> <https://ld.admin.ch/time/year/2001> <https://ld.admin.ch/time/year/2002> <https://ld.admin.ch/time/year/2003> <https://ld.admin.ch/time/year/2004> <https://ld.admin.ch/time/year/2005> <https://ld.admin.ch/time/year/2006> <https://ld.admin.ch/time/year/2007> <https://ld.admin.ch/time/year/2008> <https://ld.admin.ch/time/year/2009> <https://ld.admin.ch/time/year/2010> <https://ld.admin.ch/time/year/2011> <https://ld.admin.ch/time/year/2012> <https://ld.admin.ch/time/year/2013> <https://ld.admin.ch/time/year/2014> <https://ld.admin.ch/time/year/2015> <https://ld.admin.ch/time/year/2016> <https://ld.admin.ch/time/year/2017> <https://ld.admin.ch/time/year/2018> <https://ld.admin.ch/time/year/2019> <https://ld.admin.ch/time/year/2020> <https://ld.admin.ch/time/year/2021> <https://ld.admin.ch/time/year/2022> <https://ld.admin.ch/time/year/2023> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
             sh:nodeKind sh:IRI ;
-            sh:path cube:observedBy ] .
+            sh:path limit_1:year ;
+            meta:dataKind [ a time:GeneralDateTimeDescription ;
+                    time:unitType time:unitYear ] ],
+        [ sh:in ( cube:Observation ) ;
+            sh:nodeKind sh:IRI ;
+            sh:path rdf:type ] .
 

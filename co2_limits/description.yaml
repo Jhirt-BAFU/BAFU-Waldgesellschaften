@@ -45,7 +45,9 @@ dimensions:
     datatype: URI
     scale-type: ordinal
     path: year
-    data-kind: temporal
+    data-kind:
+      type: temporal
+      unit: year
     mapping:
       type: additive
       base: https://ld.admin.ch/time/year/

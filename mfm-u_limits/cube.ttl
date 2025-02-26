@@ -7,6 +7,7 @@
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix schema: <http://schema.org/> .
 @prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix time: <http://www.w3.org/2006/time#> .
 @prefix unit: <http://qudt.org/vocab/unit/> .
 @prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
 @prefix void: <http://rdfs.org/ns/void#> .
@@ -25,7 +26,7 @@
     schema:creativeWorkStatus <https://ld.admin.ch/vocabulary/CreativeWorkStatus/Draft> ;
     schema:creator <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     schema:dateCreated "2025-02-24"^^<http://www.w3.org/2001/XMLSchema#date> ;
-    schema:dateModified "2025-02-26T09:13:33+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:dateModified "2025-02-26T09:54:31+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:datePublished "2025-02-26"^^<http://www.w3.org/2001/XMLSchema#date> ;
     schema:description "Ein Beispiel Cube mit einem Zielwert und geographischen Informationen"@de,
         "An example Cube with a target value and geographical informations"@en,
@@ -1873,12 +1874,12 @@
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/shape> a sh:NodeShape,
         cube:Constraint ;
     sh:closed true ;
-    sh:property [ sh:in ( cube:Observation ) ;
-            sh:nodeKind sh:IRI ;
-            sh:path rdf:type ],
-        [ sh:in ( <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ) ;
+    sh:property [ sh:in ( <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ) ;
             sh:nodeKind sh:IRI ;
             sh:path cube:observedBy ],
+        [ sh:in ( cube:Observation ) ;
+            sh:nodeKind sh:IRI ;
+            sh:path rdf:type ],
         [ a cube:MeasureDimension ;
             qudt:hasUnit unit:MicroGM-PER-M3 ;
             qudt:scaleType qudt:RatioScale ;
@@ -1915,7 +1916,9 @@
             sh:maxCount 1 ;
             sh:minCount 1 ;
             sh:nodeKind sh:IRI ;
-            sh:path limit_mfm_u:year ],
+            sh:path limit_mfm_u:year ;
+            meta:dataKind [ a time:GeneralDateTimeDescription ;
+                    time:unitType time:unitYear ] ],
         [ a cube:KeyDimension ;
             qudt:scaleType qudt:NominalScale ;
             schema:description "Station der Erhebung"@de,
@@ -1930,7 +1933,8 @@
             sh:maxCount 1 ;
             sh:minCount 1 ;
             sh:nodeKind sh:IRI ;
-            sh:path limit_mfm_u:station ],
+            sh:path limit_mfm_u:station ;
+            meta:dataKind [ a schema:GeoCoordinates ] ],
         [ a cube:KeyDimension ;
             qudt:scaleType qudt:NominalScale ;
             schema:description "Messparameter (NO und NO2("@de,
