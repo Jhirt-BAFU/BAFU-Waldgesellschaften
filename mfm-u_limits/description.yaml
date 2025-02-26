@@ -1,13 +1,13 @@
 Name:
-  de: MFM-U Limit Cube
-  en: MFM-U Limit Cube
-  fr: MFM-U Limit Cube
-  it: MFM-U Limit Cube
+  de: MFM-U Limit Cube (falsche Stationen!)
+  en: MFM-U Limit Cube (wrong stations!)
+  fr: MFM-U Limit Cube (stations incorrectes!)
+  it: MFM-U Limit Cube (stazioni errate!)
 Description:
-  de: Ein Beispiel Cube mit einem Zielwert und geographischen Informationen
-  en: An example Cube with a target value and geographical informations
-  fr: Un exemple de Cube avec une valeur cible
-  it: Un esempio di Cube con un valore obiettivo
+  de: Ein Beispiel Cube mit einem Zielwert und geographischen Informationen - DISCLAIMER, die Messungen fanden nicht am angegebenen Ort statt! Dieser Datensatz dient lediglich einem Testzweck!
+  en: An example Cube with a target value and geographical informations - DISCLAIMER, the measurements did not take place at the given location! This dataset is intended for testing purposes only!
+  fr: Un exemple de Cube avec une valeur cible - DISCLAIMER, les mesures n'ont pas eu lieu au lieu indique! Ce jeu de données est destiné aux fins de test seulement!
+  it: Un esempio di Cube con un valore obiettivo - DISCLAIMER, le misurazioni non si sono state effettuate all'indirizzo indicato! Questo dataset viene utilizzato solo per scopi di test!
 Publisher:
   - IRI: https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu
 Creator:
@@ -72,12 +72,12 @@ dimensions:
     mapping:
       type: replace
       replacements:
-        Hardwald: https://environment.ld.admin.ch/foen/UBD010701/8/Station/blMUT
-        Reiden: https://environment.ld.admin.ch/foen/UBD010701/8/Station/luREI
-        Erstfeld: https://environment.ld.admin.ch/foen/UBD010701/8/Station/urERS
-        Moleno: https://environment.ld.admin.ch/foen/UBD010701/8/Station/tiMOL
-        Camignolo: https://environment.ld.admin.ch/foen/UBD010701/8/Station/tiCAM
-        Rothenbrunnen: https://environment.ld.admin.ch/foen/UBD010701/8/Station/grROT
+        Hardwald: https://environment.ld.admin.ch/foen/hydro/station/2289
+        Reiden: https://environment.ld.admin.ch/foen/hydro/station/2450
+        Erstfeld: https://environment.ld.admin.ch/foen/hydro/station/2299
+        Moleno: https://environment.ld.admin.ch/foen/hydro/station/2494
+        Camignolo: https://environment.ld.admin.ch/foen/hydro/station/2068
+        Rothenbrunnen: https://environment.ld.admin.ch/foen/hydro/station/2387
 
   Messparameter:
     name:
