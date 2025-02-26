@@ -26,7 +26,7 @@
     schema:creativeWorkStatus <https://ld.admin.ch/vocabulary/CreativeWorkStatus/Draft> ;
     schema:creator <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     schema:dateCreated "2025-02-24"^^<http://www.w3.org/2001/XMLSchema#date> ;
-    schema:dateModified "2025-02-26T12:42:29+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:dateModified "2025-02-26T12:47:39+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:datePublished "2025-02-26"^^<http://www.w3.org/2001/XMLSchema#date> ;
     schema:description "Ein Beispiel Cube mit einem Zielwert und geographischen Informationen - DISCLAIMER, die Messungen fanden nicht am angegebenen Ort statt! Dieser Datensatz dient lediglich einem Testzweck!"@de,
         "An example Cube with a target value and geographical informations - DISCLAIMER, the measurements did not take place at the given location! This dataset is intended for testing purposes only!"@en,
@@ -293,14 +293,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "47"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2003> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2003_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "42"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2003> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2003_Hardwald_NO> a cube:Observation ;
@@ -377,14 +377,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "43"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2004> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2004_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "36"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2004> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2004_Hardwald_NO> a cube:Observation ;
@@ -461,14 +461,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "42"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2005> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2005_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "40"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2005> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2005_Hardwald_NO> a cube:Observation ;
@@ -545,14 +545,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "38"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2006> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2006_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "38"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2006> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2006_Hardwald_NO> a cube:Observation ;
@@ -629,14 +629,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "36"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2007> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2007_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "35"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2007> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2007_Hardwald_NO> a cube:Observation ;
@@ -713,14 +713,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "32"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2008> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2008_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "33"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2008> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2008_Hardwald_NO> a cube:Observation ;
@@ -797,14 +797,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "31"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2009> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2009_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "34"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2009> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2009_Hardwald_NO> a cube:Observation ;
@@ -881,14 +881,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "26"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2010> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2010_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "32"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2010> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2010_Hardwald_NO> a cube:Observation ;
@@ -965,14 +965,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "37"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2011> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2011_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "35"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2011> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2011_Hardwald_NO> a cube:Observation ;
@@ -1049,14 +1049,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "31"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2012> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2012_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "35"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2012> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2012_Hardwald_NO> a cube:Observation ;
@@ -1133,14 +1133,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "31"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2013> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2013_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "36"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2013> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2013_Hardwald_NO> a cube:Observation ;
@@ -1217,14 +1217,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "29"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2014> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2014_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "32"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2014> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2014_Hardwald_NO> a cube:Observation ;
@@ -1301,14 +1301,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "29"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2015> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2015_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "34"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2015> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2015_Hardwald_NO> a cube:Observation ;
@@ -1385,14 +1385,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "24"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2016> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2016_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "29"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2016> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2016_Hardwald_NO> a cube:Observation ;
@@ -1469,14 +1469,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "19"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2017> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2017_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "29"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2017> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2017_Hardwald_NO> a cube:Observation ;
@@ -1553,14 +1553,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "14"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2018> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2018_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "25"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2018> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2018_Hardwald_NO> a cube:Observation ;
@@ -1637,14 +1637,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "13"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2019> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2019_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "25"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2019> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2019_Hardwald_NO> a cube:Observation ;
@@ -1721,14 +1721,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "12"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2020> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2020_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "21"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2020> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2020_Hardwald_NO> a cube:Observation ;
@@ -1805,14 +1805,14 @@
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "10"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2021> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2021_Erstfeld_NO2> a cube:Observation ;
     cube:observedBy <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ;
     limit_mfm_u:measuredValue "20"^^<http://www.w3.org/2001/XMLSchema#float> ;
     limit_mfm_u:parameter <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2299> ;
+    limit_mfm_u:station <https://environment.ld.admin.ch/foen/hydro/station/2056> ;
     limit_mfm_u:year <https://ld.admin.ch/time/year/2021> .
 
 <https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1/observation/2021_Hardwald_NO> a cube:Observation ;
@@ -1875,25 +1875,6 @@
         cube:Constraint ;
     sh:closed true ;
     sh:property [ a cube:KeyDimension ;
-            qudt:scaleType qudt:NominalScale ;
-            schema:description "Station der Erhebung"@de,
-                "Station"@en,
-                "Station"@fr,
-                "Stazione"@it ;
-            schema:name "Station"@de,
-                "Station"@en,
-                "Station"@fr,
-                "Stazione"@it ;
-            sh:in ( <https://environment.ld.admin.ch/foen/hydro/station/2068> <https://environment.ld.admin.ch/foen/hydro/station/2299> <https://environment.ld.admin.ch/foen/hydro/station/2289> <https://environment.ld.admin.ch/foen/hydro/station/2494> <https://environment.ld.admin.ch/foen/hydro/station/2450> <https://environment.ld.admin.ch/foen/hydro/station/2387> ) ;
-            sh:maxCount 1 ;
-            sh:minCount 1 ;
-            sh:nodeKind sh:IRI ;
-            sh:path limit_mfm_u:station ;
-            meta:dataKind [ a schema:GeoCoordinates ] ],
-        [ sh:in ( <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ) ;
-            sh:nodeKind sh:IRI ;
-            sh:path cube:observedBy ],
-        [ a cube:KeyDimension ;
             qudt:scaleType qudt:OrdinalScale ;
             schema:description "Jahr der Erhebung"@de ;
             schema:name "Jahr"@de,
@@ -1907,24 +1888,28 @@
             sh:path limit_mfm_u:year ;
             meta:dataKind [ a time:GeneralDateTimeDescription ;
                     time:unitType time:unitYear ] ],
-        [ a cube:KeyDimension ;
-            qudt:scaleType qudt:NominalScale ;
-            schema:description "Messparameter (NO und NO2("@de,
-                "Measure (NO and NO2)"@en,
-                "Mesure (NO et NO2)"@fr,
-                "Misura (NO e NO2)"@it ;
-            schema:name "Messparameter"@de,
-                "Measure"@en,
-                "Mesure"@fr,
-                "Misura"@it ;
-            sh:in ( <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ) ;
-            sh:maxCount 1 ;
-            sh:minCount 1 ;
+        [ sh:in ( <https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu> ) ;
             sh:nodeKind sh:IRI ;
-            sh:path limit_mfm_u:parameter ],
+            sh:path cube:observedBy ],
         [ sh:in ( cube:Observation ) ;
             sh:nodeKind sh:IRI ;
             sh:path rdf:type ],
+        [ a cube:KeyDimension ;
+            qudt:scaleType qudt:NominalScale ;
+            schema:description "Station der Erhebung"@de,
+                "Station"@en,
+                "Station"@fr,
+                "Stazione"@it ;
+            schema:name "Station"@de,
+                "Station"@en,
+                "Station"@fr,
+                "Stazione"@it ;
+            sh:in ( <https://environment.ld.admin.ch/foen/hydro/station/2068> <https://environment.ld.admin.ch/foen/hydro/station/2056> <https://environment.ld.admin.ch/foen/hydro/station/2289> <https://environment.ld.admin.ch/foen/hydro/station/2494> <https://environment.ld.admin.ch/foen/hydro/station/2450> <https://environment.ld.admin.ch/foen/hydro/station/2387> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path limit_mfm_u:station ;
+            meta:dataKind [ a schema:GeoCoordinates ] ],
         [ a cube:MeasureDimension ;
             qudt:hasUnit unit:MicroGM-PER-M3 ;
             qudt:scaleType qudt:RatioScale ;
@@ -1949,5 +1934,20 @@
                         "Valore limite per NO2"@it ;
                     schema:value 30 ;
                     meta:annotationContext [ sh:hasValue <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ;
-                            sh:path limit_mfm_u:parameter ] ] ] .
+                            sh:path limit_mfm_u:parameter ] ] ],
+        [ a cube:KeyDimension ;
+            qudt:scaleType qudt:NominalScale ;
+            schema:description "Messparameter (NO und NO2("@de,
+                "Measure (NO and NO2)"@en,
+                "Mesure (NO et NO2)"@fr,
+                "Misura (NO e NO2)"@it ;
+            schema:name "Messparameter"@de,
+                "Measure"@en,
+                "Mesure"@fr,
+                "Misura"@it ;
+            sh:in ( <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO> <https://environment.ld.admin.ch/foen/test_target_mfm_u/parameter/NO2> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path limit_mfm_u:parameter ] .
 
