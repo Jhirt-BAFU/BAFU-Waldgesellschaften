@@ -92,6 +92,8 @@ dimensions:
     datatype: URI
     scale-type: ordinal
     path: municipality
+    data-kind:
+      type: spatial-shape
     mapping:
       type: additive
       base: https://ld.admin.ch/municipality/
