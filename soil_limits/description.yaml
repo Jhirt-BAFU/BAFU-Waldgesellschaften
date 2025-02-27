@@ -1,0 +1,148 @@
+Name:
+  de: Bodenbelastung durch Schwermetalle (Cube for limits)
+  en: Soil pollution by heavy metals (Cube for limits)
+  fr: Pollution du sol par les métaux lourds (Cube pour les limites)
+  it: Polluzione del suolo dai metalli pesanti (Cube per i limiti)
+Description:
+  de: Ein Beispiel Cube mit einem Zielwert und geographischen Informationen - DISCLAIMER, dieser Cube dient einer Weiterentwicklung
+  en: An example Cube with a target value and geographical informations - DISCLAIMER, this Cube is used for further development
+  fr: Un exemple de Cube avec une valeur cible - DISCLAIMER, les mesures n'ont pas été effectuées à l'adresse indiquée! Ce dataset est utilisé uniquement pour des fins de test!
+  it: Un esempio di Cube con un valore obiettivo - DISCLAIMER, le misure non sono state effettuate all'indirizzo indicato! Questo dataset viene utilizzato solo per scopi di test!
+Publisher:
+  - IRI: https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu
+Creator:
+  - IRI: https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu
+Contributor:
+  - IRI: https://register.ld.admin.ch/opendataswiss/org/bundesamt-fur-umwelt-bafu
+    Name: Bundesamt für Umwelt
+Date Created:
+  2025-02-24
+Contact Point:
+  E-Mail: marco.kronenberg@bafu.admin.ch
+  Name: Bundesamt für Umwelt
+Base-URI: https://environment.ld.admin.ch/foen/test_target/
+Identifier: target_soil
+Version: 1
+Work Status:
+  Draft
+Visualize:
+  True
+# Optional but recommended
+Accrual Periodicity: yearly
+
+Namespace: limit_mfm_u
+
+dimensions:
+  Beprobungszeitraum:
+    name:
+      de: Beprobungszeitraum
+      fr: Période d'étude
+      it: Periodo di studio
+      en: Study period
+    description:
+      de: Zeitraum der Beprobung
+    dimension-type: Key Dimension
+    datatype: URI
+    scale-type: ordinal
+    path: period
+    mapping:
+      type: replace
+      replacements:
+        1985-1989: https://environment.ld.admin.ch/foen/ubd0066/9/samplingperiod/1
+        1990-1994: https://environment.ld.admin.ch/foen/ubd0066/9/samplingperiod/2
+        1995-1999: https://environment.ld.admin.ch/foen/ubd0066/9/samplingperiod/3
+        2000-2004: https://environment.ld.admin.ch/foen/ubd0066/9/samplingperiod/4
+        2005-2009: https://environment.ld.admin.ch/foen/ubd0066/9/samplingperiod/5
+        2010-2014: https://environment.ld.admin.ch/foen/ubd0066/9/samplingperiod/6
+
+
+  Schwermetall:
+    name:
+      de: Schwermetall
+      fr: Métaux lourds
+      it: Metalli pesanti
+      en: Heavy metals
+    description:
+      de: Schwermetall
+    dimension-type: Key Dimension
+    datatype: URI
+    scale-type: ordinal
+    path: heavy_metal
+    mapping:
+      type: replace
+      replacements:
+        Nickel: https://ld.admin.ch/cube/dimension/el01/ni
+        Blei: https://ld.admin.ch/cube/dimension/el02/pb
+        Quecksilber: https://ld.admin.ch/cube/dimension/el03/hg
+        Kupfer: https://ld.admin.ch/cube/dimension/el04/cu
+        Zink: https://ld.admin.ch/cube/dimension/el05/zn
+        Cadmium: https://ld.admin.ch/cube/dimension/el06/cd
+        Cobalt: https://ld.admin.ch/cube/dimension/el07/co
+        Chrom: https://ld.admin.ch/cube/dimension/el08/cr
+
+  Gemeinde-nr:
+    name:
+      de: Gemeinde
+      fr: Commune
+      it: Comune
+      en: Municipality
+    description:
+      de: Gemeinde
+    dimension-type: Key Dimension
+    datatype: URI
+    scale-type: ordinal
+    path: municipality
+    mapping:
+      type: additive
+      base: https://ld.admin.ch/municipality/
+
+  Schwermetallkonzentration (mg/kg DM):
+    name:
+      de: Schwermetallkonzentration
+      fr: Concentration en métaux lourds
+      it: Concentratzione di metalli pesanti
+      en: Heavy metal concentration
+    description:
+      de: Schwermetallkonzentration
+    datatype: float
+    dimension-type: Measure Dimension
+    scale-type: ratio
+    path: heavy_metal_concentration
+    unit: MicroGM-PER-KiloGM
+    annotation:
+      - type: limit
+        value: 40
+        name:
+          de: Grenzwert für Kupfer
+          fr: Limite pour le cuivre
+          it: Limite per il coper
+          en: Limit for copper
+        context:
+          Schwermetall: Kupfer
+      - type: limit
+        value: 0.8
+        name:
+          de: Grenzwert für Cadmium
+          fr: Limite pour le cadmium
+          it: Limite per il cadmio
+          en: Limit for cadmium
+        context:
+          Schwermetall: Cadmium
+      - type: limit
+        value: 50
+        name:
+          de: Grenzwert für Blei
+          fr: Limite pour le plomb
+          it: Limite per il plomb
+          en: Limit for lead
+        context:
+          Schwermetall: Blei
+      - type: limit
+        value: 150
+        name:
+          de: Grenzwert für Zink
+          fr: Limite pour le zinc
+          it: Limite per il zinco
+          en: Limit for zinc
+        context:
+          Schwermetall: Zink
