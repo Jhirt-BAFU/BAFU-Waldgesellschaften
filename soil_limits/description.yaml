@@ -72,13 +72,13 @@ dimensions:
       type: replace
       replacements:
         Nickel: https://ld.admin.ch/cube/dimension/el01/ni
-        Blei: https://ld.admin.ch/cube/dimension/el02/pb
-        Quecksilber: https://ld.admin.ch/cube/dimension/el03/hg
-        Kupfer: https://ld.admin.ch/cube/dimension/el04/cu
-        Zink: https://ld.admin.ch/cube/dimension/el05/zn
-        Cadmium: https://ld.admin.ch/cube/dimension/el06/cd
-        Cobalt: https://ld.admin.ch/cube/dimension/el07/co
-        Chrom: https://ld.admin.ch/cube/dimension/el08/cr
+        Blei: https://ld.admin.ch/cube/dimension/el01/pb
+        Quecksilber: https://ld.admin.ch/cube/dimension/el01/hg
+        Kupfer: https://ld.admin.ch/cube/dimension/el01/cu
+        Zink: https://ld.admin.ch/cube/dimension/el01/zn
+        Cadmium: https://ld.admin.ch/cube/dimension/el01/cd
+        Cobalt: https://ld.admin.ch/cube/dimension/el01/co
+        Chrom: https://ld.admin.ch/cube/dimension/el01/cr
 
   Gemeinde-nr:
     name:
