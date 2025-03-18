@@ -1,0 +1,7 @@
+GRADIENT_ID,START_GRADIENT,END_GRADIENT,SECTOR_LABEL_DE,SECTOR_LABEL_FR,SECTOR_LABEL_IT
+1,0,10,Hangneigung 0 - 10%,,
+2,11,25,Hangneigung 11 - 25%,,
+3,26,50,Hangneigung 26 - 50%,,
+4,51,75,Hangneigung 51 - 75%,,
+5,76,100,Hangneigung 76 - 100%,,
+6,101,9999999,Hangneigung > 100%,,

@@ -1,0 +1,103 @@
+@prefix schema: <http://schema.org/> .
+@prefix : <http://lindas.admin.ch/BFH/> .
+@prefix wikidata: <https://www.wikidata.org/wiki/> .
+@prefix purl: <http://purl.org/ontology/wo/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+:GrowthDetail a rdfs:Class .
+
+:NAIS-1 a wikidata:Q1418712 ;
+    schema:identifier "NAIS-1" ;
+    rdfs:label "Luzulo sylvaticae-/L. niveae-Fagetum typicum"@la ;
+    rdfs:label "Typischer Hainsimsen-Buchenwald"@de ;
+    rdfs:label "Hêtraie à Luzule des forêts typique"@fr ;
+    rdfs:label "?"@it ;
+    rdfs:alternateName "Typischer Hainsimsen-Bu-Wald"@de ;
+    rdfs:alternateName "?"@fr ;
+    rdfs:alternateName "?"@it ;
+    :forest_associationName "Typischer Hainsimsen-Bu-Wald"@de ;
+    :forest_associationName "?"@fr ;
+    :forest_associationName "?"@it ;
+    schema:image "https://lindas.admin.ch/NAIS1.png" ;
+    :requirementType 1 ;
+    purl:growsIn :NAIS-ALTITUDE-1 ;
+    purl:growsIn :NAIS-EXPOSITION-1 ;
+    purl:growsIn [
+        a :NAIS-GrowthDetail;
+        purl:growsIn :ALTITUDE-1;
+        :hasIntensityType 1 ;
+        rdfs:label "Hauptvorkommen"@de ;
+        rdfs:label "?"@fr ;
+        rdfs:label "?"@it ;
+    ] ;
+    :growsIn [
+        a :NAIS-GrowthDetail;
+        purl:growsIn :NAIS-GRADIENT-1;
+        :hasIntensityType 1 ;
+        rdfs:label "Hauptvorkommen"@de ;
+        rdfs:label "?"@fr ;
+        rdfs:label "?"@it ;
+    ] ;
+    :growsIn [
+        a :NAIS-GrowthDetail;
+        purl:growsIn :EXPOSITION-1;
+        :hasIntensityType 1 ;
+        rdfs:label "Hauptvorkommen"@de ;
+        rdfs:label "?"@fr ;
+        rdfs:label "?"@it ;
+    ] ;
+    rdfs:partof :NAIS-NAIS_SUBTYPE-1
+    .
+
+:NAIS-ALTITUDE-1 a purl:Habitat ;
+    :startAltitude 200 ;
+    :endAltitude 250 ;
+    :direction "EW" ;
+    :directionString "Ost- oder Westausrichtung"@de ;
+    :directionString "?"@fr ;
+    :directionString "?"@it ;
+    .
+
+:NAIS-GRADIENT-1 a rdfs:Class ;
+    schema:identifier ":NAIS-GRADIENT-1" ;
+    :startDegree360 0 ;
+    :stopDegree360 10 ;
+    rdfs:label "Hangneigung 0 - 10%"@de ;
+    rdfs:label "?"@fr ;
+    rdfs:label "?"@it ;
+    .
+
+:NAIS-EXPOSITION-1 a purl:Habitat ;
+    schema:identifier "NAIS-EXPOSITION-1" ;
+    :startDegree400 1 ;
+    :stopDegree400 25 ;
+    rdfs:label "N - NNO"@de ;
+    rdfs:label "?"@fr ;
+    rdfs:label "?"@it ;
+    .
+
+:NAIS-TYPE-1 a rdfs:Class ;
+    rdfs:label "Buchenwälder"@de ;
+    rdfs:label "?"@fr ;
+    rdfs:label "?"@it ;
+    .
+
+:NAIS_SUBTYPE-1 a rdfs:Class ;
+    rdfs:subClassOf :NAIS-TYPE-1 ;
+    rdfs:label "Buche submontan mittel"@de ;
+    rdfs:label "?"@fr ;
+    rdfs:label "?"@it ;
+    .
+
+:NAIS-PLANT-1 a wikidata:Q756 ;
+    :SISFR_NR 100 ;
+    rdfs:partof wikidata:Q10884 ;
+    purl:growsIn [
+        a :NAIS-GrowthDetail;
+        purl:growsIn :NAIS-1;
+        :hasIntensityType 1 ;
+        rdfs:label "dominant"@de ;
+        rdfs:label "?"@fr ;
+        rdfs:label "?"@it ;
+    ] ;
+    .

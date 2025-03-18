@@ -1,0 +1,50 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix meta: <https://cube.link/meta/> .
+@prefix ns1: <https://ld.admin.ch/cube/dimension/waldgesellschaften/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix schema1: <http://schema.org/> .
+@prefix sd_md: <https://cube-creator.zazuko.com/shared-dimensions/vocab#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ld.admin.ch/cube/dimension/waldgesellschaften> a schema1:DefinedTermSet,
+        meta:SharedDimension ;
+    dct:contributor [ schema1:email "joshua.hirt@bafu.admin.ch"^^xsd:string ;
+            schema1:name "joshua hirt"^^xsd:string ] ;
+    dct:title "Waldgesellschaften"@de,
+        "Waldgesellschaften"@en,
+        "Waldgesellschaften"@fr,
+        "Waldgesellschaften"@it ;
+    schema1:description "Nais"@en,
+        "Nais"@fr ;
+    schema1:hasDefinedTerm ns1:1 ;
+    schema1:identifier "waldgesellschaften" ;
+    schema1:name "Waldgesellschaften"@de,
+        "Waldgesellschaften"@en,
+        "Waldgesellschaften"@fr,
+        "Waldgesellschaften"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    sh:property [ qudt:scaleType qudt:Nominal ;
+            schema1:name "Waldgesellschaften"@de,
+                "Waldgesellschaften"@en,
+                "Waldgesellschaften"@fr,
+                "Waldgesellschaften"@it ] .
+
+ns1:1 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 1 ;
+    schema1:inDefinedTermSet <https://ld.admin.ch/cube/dimension/waldgesellschaften> ;
+    schema1:name "Typischer Hainsimsen-Buchenwald"@de,
+        "Hêtraie à  Luzule des forêts typique"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:guggus "https://ld.admin.ch/country/CHE" ;
+    ns1:hasGraphics 1 ;
+    ns1:label "Typischer Hainsimsen-Bu-Wald"@de,
+        "?"@fr,
+        "?"@it ;
+    ns1:requirement "?"^^xsd:string ;
+    ns1:shortname "Typischer Hainsimsen-Bu-Wald"@de,
+        "?"@fr,
+        "?"@it .
+
