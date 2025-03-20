@@ -34,11 +34,12 @@ ns1:1 a schema1:DefinedTerm,
         sd_md:SharedDimensionTerm ;
     schema1:identifier 1 ;
     schema1:inDefinedTermSet <https://ld.admin.ch/cube/dimension/waldgesellschaften> ;
+    schema1:isPartOf ns1:1 ;
     schema1:name "Typischer Hainsimsen-Buchenwald"@de,
         "Hêtraie à  Luzule des forêts typique"@fr,
-        "?"@it ;
+        "?"@it,
+        "Luzulo sylvaticae-/L. niveae-Fagetum typicum"@la ;
     schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
-    ns1:guggus "https://ld.admin.ch/country/CHE" ;
     ns1:hasGraphics 1 ;
     ns1:label "Typischer Hainsimsen-Bu-Wald"@de,
         "?"@fr,

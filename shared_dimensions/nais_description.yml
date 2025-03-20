@@ -20,9 +20,9 @@ Terms:
   name-field: NAIS_NAME
   multilingual: True
 
-  link-to-other-terms:
+  links-to-other-terms:
     NAIS_MAIN_VARIANT_ID:
-      property: http://www.w3.org/2004/02/skos/core#broader
+      property: http://schema.org/isPartOf
 
   other-fields:
     NAIS_SHORTNAME:
@@ -39,7 +39,4 @@ Terms:
     REQUIREMENT_TYPE:
       URI: /requirement
       datatype: string
-    COUNTRY: 
-      URI: /guggus
-      dataype: string
     
