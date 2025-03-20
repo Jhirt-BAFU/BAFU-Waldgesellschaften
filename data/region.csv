@@ -1,0 +1,18 @@
+ELEVATION_LEVEL_ID, LABEL_DE, LABEL_FR, LABEL_IT
+1,Höhenstufe collin,?,?
+2,Höhenstufe submontan,?,?
+3,Höhenstufe untermontan,?,?
+4,Höhenstufe obermontan,?,?
+5,Höhenstufe hochmontan,?,?
+6,Höhenstufe subalpin,?,?
+7,Höhenstufe obersubalpin,?,?
+8,Region Jura,?,?
+9,Region Mittelland,?,?
+10,Region 1,?,?
+11,Region 2A,?,?
+12,Region 2B,?,?
+13,Region 3,?,?
+14,Region 4,?,?
+15,Region 5A,?,?
+16,Region 5AA,?,?
+17,Region 5B,?,?

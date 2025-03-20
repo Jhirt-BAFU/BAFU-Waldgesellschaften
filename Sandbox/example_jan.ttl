@@ -46,8 +46,14 @@
         rdfs:label "?"@fr ;
         rdfs:label "?"@it ;
     ] ;
-    rdfs:partof :NAIS-NAIS_SUBTYPE-1
+    rdfs:partof :NAIS-NAIS_SUBTYPE-1 ;
     .
+
+:atDiseaseRisk a rdfs:Class ;
+   rdfs:label "krankheitsgefährdet"@de ;
+   rdfs:label "?"@fr ;
+   rdfs:label "?"@it ;
+   .
 
 :NAIS-ALTITUDE-1 a purl:Habitat ;
     :startAltitude 200 ;
@@ -100,4 +106,51 @@
         rdfs:label "?"@fr ;
         rdfs:label "?"@it ;
     ] ;
+    a wikidata:Q1065449 ; # Entspricht nicht den Daten; hier nur zu Demozwecken
+    a :atDiseaseRisk ; # Entspricht nicht den Daten; hier nur zu Demozwecken
+    rdfs:partof :PROPERTY-GROUP-1 ; # Entspricht nicht den Daten; hier nur zu Demozwecken
+    rdfs:partof :PROPERTY-GROUP-2 ;# Entspricht nicht den Daten; hier nur zu Demozwecken
+    :APPEARANCE_LEVEL-2 :REGION-1 ;
     .
+
+:PROPERTY-GROUP-1 a wikidata:Q937228 ;
+    rdfs:label "Hochstaudenflur"@de ;
+    rdfs:label "?"@fr ;
+    rdfs:label "?"@it ;
+    .
+
+:PROPERTY-GROUP-2 a wikidata:Q937228 ;
+                  rdfs:label "basisch"@de ;
+                  rdfs:label "?"@fr ;
+                  rdfs:label "?"@it ;
+    .
+
+:REGION-1 a schema:elevation ;
+                   rdfs:label "Höhenstufe collin"@de ;
+                   rdfs:label "?"@fr ;
+                   rdfs:label "?"@it ;
+    .
+
+:APPEARANCE_LEVEL-0 a rdfs:Class ;
+                    rdfs:label "nicht od. selten vorhanden"@de ;
+                    rdfs:label "?"@fr ;
+                    rdfs:label "?"@it ;
+    .
+
+:APPEARANCE_LEVEL-1 a rdfs:Class ;
+                    rdfs:label "sehr häufig"@de ;
+                    rdfs:label "?"@fr ;
+                    rdfs:label "?"@it ;
+.
+
+:APPEARANCE_LEVEL-2 a rdfs:Class ;
+                    rdfs:label "wenig häufig"@de ;
+                    rdfs:label "?"@fr ;
+                    rdfs:label "?"@it ;
+.
+
+:APPEARANCE_LEVEL-9 a rdfs:Class ;
+                    rdfs:label "nicht bestimmt"@de ;
+                    rdfs:label "?"@fr ;
+                    rdfs:label "?"@it ;
+.
