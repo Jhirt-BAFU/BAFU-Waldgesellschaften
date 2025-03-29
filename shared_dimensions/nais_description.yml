@@ -23,6 +23,10 @@ Terms:
   links-to-other-terms:
     NAIS_MAIN_VARIANT_ID:
       property: http://schema.org/isPartOf
+    GRADIENT_ID:
+      property: /hasGrad
+    NAIS_INTENSITY:
+      property: /hasgradIntensity
 
   other-fields:
     NAIS_SHORTNAME:
