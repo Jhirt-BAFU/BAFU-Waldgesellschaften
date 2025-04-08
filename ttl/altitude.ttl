@@ -1,0 +1,1671 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix meta: <https://cube.link/meta/> .
+@prefix ns1: <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix schema1: <http://schema.org/> .
+@prefix sd_md: <https://cube-creator.zazuko.com/shared-dimensions/vocab#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ns1:1 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 1 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 250 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 200 .
+
+ns1:10 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 10 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 700 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 651 .
+
+ns1:100 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 100 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1000 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 951 .
+
+ns1:101 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 101 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1050 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1001 .
+
+ns1:102 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 102 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1100 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1051 .
+
+ns1:103 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 103 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1150 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1101 .
+
+ns1:104 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 104 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1200 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1151 .
+
+ns1:105 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 105 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1250 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1201 .
+
+ns1:106 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 106 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1300 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1251 .
+
+ns1:107 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 107 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1350 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1301 .
+
+ns1:108 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 108 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1400 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1351 .
+
+ns1:109 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 109 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1450 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1401 .
+
+ns1:11 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 11 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 750 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 701 .
+
+ns1:110 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 110 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1500 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1451 .
+
+ns1:111 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 111 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1550 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1501 .
+
+ns1:112 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 112 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1600 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1551 .
+
+ns1:113 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 113 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1650 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1601 .
+
+ns1:114 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 114 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1700 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1651 .
+
+ns1:115 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 115 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1750 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1701 .
+
+ns1:116 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 116 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1800 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1751 .
+
+ns1:117 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 117 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1850 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1801 .
+
+ns1:118 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 118 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1900 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1851 .
+
+ns1:119 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 119 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1950 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1901 .
+
+ns1:12 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 12 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 800 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 751 .
+
+ns1:120 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 120 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2000 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 1951 .
+
+ns1:121 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 121 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2050 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 2001 .
+
+ns1:122 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 122 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2100 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 2051 .
+
+ns1:123 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 123 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2150 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 2101 .
+
+ns1:124 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 124 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2200 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 2151 .
+
+ns1:125 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 125 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2250 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 2201 .
+
+ns1:126 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 126 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2300 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 2251 .
+
+ns1:13 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 13 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 850 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 801 .
+
+ns1:14 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 14 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 900 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 851 .
+
+ns1:15 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 15 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 950 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 901 .
+
+ns1:16 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 16 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1000 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 951 .
+
+ns1:17 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 17 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1050 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1001 .
+
+ns1:18 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 18 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1100 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1051 .
+
+ns1:19 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 19 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1150 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1101 .
+
+ns1:2 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 2 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 300 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 251 .
+
+ns1:20 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 20 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1200 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1151 .
+
+ns1:21 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 21 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1250 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1201 .
+
+ns1:22 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 22 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1300 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1251 .
+
+ns1:23 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 23 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1350 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1301 .
+
+ns1:24 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 24 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1400 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1351 .
+
+ns1:25 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 25 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1450 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1401 .
+
+ns1:26 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 26 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1500 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1451 .
+
+ns1:27 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 27 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1550 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1501 .
+
+ns1:28 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 28 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1600 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1551 .
+
+ns1:29 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 29 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1650 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1601 .
+
+ns1:3 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 3 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 350 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 301 .
+
+ns1:30 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 30 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1700 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1651 .
+
+ns1:31 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 31 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1750 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1701 .
+
+ns1:32 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 32 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1800 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1751 .
+
+ns1:33 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 33 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1850 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1801 .
+
+ns1:34 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 34 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1900 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1851 .
+
+ns1:35 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 35 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1950 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1901 .
+
+ns1:36 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 36 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2000 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 1951 .
+
+ns1:37 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 37 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2050 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 2001 .
+
+ns1:38 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 38 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2100 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 2051 .
+
+ns1:39 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 39 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2150 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 2101 .
+
+ns1:4 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 4 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 400 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 351 .
+
+ns1:40 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 40 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2200 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 2151 .
+
+ns1:41 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 41 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2250 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 2201 .
+
+ns1:42 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 42 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2300 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 2251 .
+
+ns1:43 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 43 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 250 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 200 .
+
+ns1:44 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 44 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 300 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 251 .
+
+ns1:45 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 45 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 350 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 301 .
+
+ns1:46 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 46 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 400 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 351 .
+
+ns1:47 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 47 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 450 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 401 .
+
+ns1:48 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 48 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 500 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 451 .
+
+ns1:49 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 49 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 550 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 501 .
+
+ns1:5 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 5 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 450 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 401 .
+
+ns1:50 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 50 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 600 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 551 .
+
+ns1:51 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 51 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 650 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 601 .
+
+ns1:52 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 52 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 700 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 651 .
+
+ns1:53 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 53 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 750 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 701 .
+
+ns1:54 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 54 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 800 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 751 .
+
+ns1:55 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 55 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 850 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 801 .
+
+ns1:56 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 56 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 900 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 851 .
+
+ns1:57 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 57 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 950 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 901 .
+
+ns1:58 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 58 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1000 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 951 .
+
+ns1:59 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 59 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1050 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1001 .
+
+ns1:6 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 6 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 500 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 451 .
+
+ns1:60 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 60 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1100 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1051 .
+
+ns1:61 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 61 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1150 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1101 .
+
+ns1:62 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 62 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1200 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1151 .
+
+ns1:63 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 63 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1250 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1201 .
+
+ns1:64 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 64 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1300 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1251 .
+
+ns1:65 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 65 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1350 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1301 .
+
+ns1:66 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 66 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1400 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1351 .
+
+ns1:67 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 67 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1450 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1401 .
+
+ns1:68 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 68 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1500 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1451 .
+
+ns1:69 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 69 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1550 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1501 .
+
+ns1:7 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 7 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 550 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 501 .
+
+ns1:70 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 70 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1600 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1551 .
+
+ns1:71 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 71 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1650 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1601 .
+
+ns1:72 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 72 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1700 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1651 .
+
+ns1:73 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 73 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1750 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1701 .
+
+ns1:74 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 74 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1800 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1751 .
+
+ns1:75 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 75 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1850 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1801 .
+
+ns1:76 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 76 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1900 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1851 .
+
+ns1:77 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 77 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 1950 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1901 .
+
+ns1:78 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 78 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2000 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 1951 .
+
+ns1:79 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 79 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2050 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 2001 .
+
+ns1:8 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 8 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 600 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 551 .
+
+ns1:80 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 80 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2100 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 2051 .
+
+ns1:81 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 81 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2150 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 2101 .
+
+ns1:82 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 82 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2200 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 2151 .
+
+ns1:83 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 83 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2250 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 2201 .
+
+ns1:84 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 84 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Nordausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 2300 ;
+    ns1:shortname "N"^^xsd:string ;
+    ns1:startswith 2251 .
+
+ns1:85 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 85 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 250 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 200 .
+
+ns1:86 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 86 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 300 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 251 .
+
+ns1:87 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 87 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 350 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 301 .
+
+ns1:88 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 88 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 400 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 351 .
+
+ns1:89 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 89 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 450 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 401 .
+
+ns1:9 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 9 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Ost- oder Westausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 650 ;
+    ns1:shortname "EW"^^xsd:string ;
+    ns1:startswith 601 .
+
+ns1:90 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 90 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 500 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 451 .
+
+ns1:91 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 91 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 550 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 501 .
+
+ns1:92 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 92 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 600 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 551 .
+
+ns1:93 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 93 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 650 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 601 .
+
+ns1:94 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 94 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 700 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 651 .
+
+ns1:95 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 95 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 750 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 701 .
+
+ns1:96 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 96 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 800 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 751 .
+
+ns1:97 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 97 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 850 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 801 .
+
+ns1:98 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 98 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 900 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 851 .
+
+ns1:99 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 99 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> ;
+    schema1:name "Südausrichtung"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 950 ;
+    ns1:shortname "S"^^xsd:string ;
+    ns1:startswith 901 .
+
+<https://environment.ld.admin.ch/wald/waldgesellschaften/altitude> a schema1:DefinedTermSet,
+        meta:SharedDimension ;
+    dct:contributor [ schema1:email "joshua.hirt@bafu.admin.ch"^^xsd:string ;
+            schema1:name "joshua hirt"^^xsd:string ] ;
+    dct:title "Höhe"@de,
+        "Altitude"@en,
+        "Altitude"@fr,
+        "Altitudine"@it ;
+    schema1:description "Nais"@de,
+        "Altitude as in described by NAIS"@en,
+        "Nais"@fr,
+        "Nais"@it ;
+    schema1:hasDefinedTerm ns1:1,
+        ns1:10,
+        ns1:100,
+        ns1:101,
+        ns1:102,
+        ns1:103,
+        ns1:104,
+        ns1:105,
+        ns1:106,
+        ns1:107,
+        ns1:108,
+        ns1:109,
+        ns1:11,
+        ns1:110,
+        ns1:111,
+        ns1:112,
+        ns1:113,
+        ns1:114,
+        ns1:115,
+        ns1:116,
+        ns1:117,
+        ns1:118,
+        ns1:119,
+        ns1:12,
+        ns1:120,
+        ns1:121,
+        ns1:122,
+        ns1:123,
+        ns1:124,
+        ns1:125,
+        ns1:126,
+        ns1:13,
+        ns1:14,
+        ns1:15,
+        ns1:16,
+        ns1:17,
+        ns1:18,
+        ns1:19,
+        ns1:2,
+        ns1:20,
+        ns1:21,
+        ns1:22,
+        ns1:23,
+        ns1:24,
+        ns1:25,
+        ns1:26,
+        ns1:27,
+        ns1:28,
+        ns1:29,
+        ns1:3,
+        ns1:30,
+        ns1:31,
+        ns1:32,
+        ns1:33,
+        ns1:34,
+        ns1:35,
+        ns1:36,
+        ns1:37,
+        ns1:38,
+        ns1:39,
+        ns1:4,
+        ns1:40,
+        ns1:41,
+        ns1:42,
+        ns1:43,
+        ns1:44,
+        ns1:45,
+        ns1:46,
+        ns1:47,
+        ns1:48,
+        ns1:49,
+        ns1:5,
+        ns1:50,
+        ns1:51,
+        ns1:52,
+        ns1:53,
+        ns1:54,
+        ns1:55,
+        ns1:56,
+        ns1:57,
+        ns1:58,
+        ns1:59,
+        ns1:6,
+        ns1:60,
+        ns1:61,
+        ns1:62,
+        ns1:63,
+        ns1:64,
+        ns1:65,
+        ns1:66,
+        ns1:67,
+        ns1:68,
+        ns1:69,
+        ns1:7,
+        ns1:70,
+        ns1:71,
+        ns1:72,
+        ns1:73,
+        ns1:74,
+        ns1:75,
+        ns1:76,
+        ns1:77,
+        ns1:78,
+        ns1:79,
+        ns1:8,
+        ns1:80,
+        ns1:81,
+        ns1:82,
+        ns1:83,
+        ns1:84,
+        ns1:85,
+        ns1:86,
+        ns1:87,
+        ns1:88,
+        ns1:89,
+        ns1:9,
+        ns1:90,
+        ns1:91,
+        ns1:92,
+        ns1:93,
+        ns1:94,
+        ns1:95,
+        ns1:96,
+        ns1:97,
+        ns1:98,
+        ns1:99 ;
+    schema1:identifier "https://environment.ld.admin.ch/wald/waldgesellschaften/altitude" ;
+    schema1:name "Höhe"@de,
+        "Altitude"@en,
+        "Altitude"@fr,
+        "Altitudine"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    sh:property [ qudt:scaleType qudt:Nominal ;
+            schema1:name "Höhe"@de,
+                "Altitude"@en,
+                "Altitude"@fr,
+                "Altitudine"@it ] .
+

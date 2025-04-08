@@ -1,0 +1,113 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix meta: <https://cube.link/meta/> .
+@prefix ns1: <https://environment.ld.admin.ch/wald/waldgesellschaften/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix schema1: <http://schema.org/> .
+@prefix sd_md: <https://cube-creator.zazuko.com/shared-dimensions/vocab#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://environment.ld.admin.ch/wald/waldgesellschaften> a schema1:DefinedTermSet,
+        meta:SharedDimension ;
+    dct:contributor [ schema1:email "joshua.hirt@bafu.admin.ch"^^xsd:string ;
+            schema1:name "joshua hirt"^^xsd:string ] ;
+    dct:title "Waldgesellschaften"@de,
+        "Waldgesellschaften"@en,
+        "Waldgesellschaften"@fr,
+        "Waldgesellschaften"@it ;
+    schema1:description "Nais"@en,
+        "Nais"@fr ;
+    schema1:hasDefinedTerm ns1:1 ;
+    schema1:identifier "https://environment.ld.admin.ch/wald/waldgesellschaften" ;
+    schema1:name "Waldgesellschaften"@de,
+        "Waldgesellschaften"@en,
+        "Waldgesellschaften"@fr,
+        "Waldgesellschaften"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    sh:property [ qudt:scaleType qudt:Nominal ;
+            schema1:name "Waldgesellschaften"@de,
+                "Waldgesellschaften"@en,
+                "Waldgesellschaften"@fr,
+                "Waldgesellschaften"@it ] .
+
+ns1:1 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 1 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften> ;
+    schema1:name "Typischer Hainsimsen-Buchenwald"@de,
+        "Hêtraie à  Luzule des forêts typique"@fr,
+        "?"@it,
+        "Luzulo sylvaticae-/L. niveae-Fagetum typicum"@la ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:hasGraphics 1 ;
+    ns1:label "Typischer Hainsimsen-Bu-Wald"@de,
+        "?"@fr,
+        "?"@it ;
+    ns1:occursAtAltitude <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/10/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/100/occurrence/2>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/11/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/12/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/13/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/14/occurrence/2>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/15/occurrence/2>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/2/occurrence/2>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/3/occurrence/2>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/4/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/44/occurrence/2>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/45/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/46/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/47/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/48/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/49/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/5/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/50/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/51/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/52/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/53/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/54/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/55/occurrence/2>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/56/occurrence/2>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/6/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/7/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/8/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/86/occurrence/2>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/87/occurrence/2>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/88/occurrence/2>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/89/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/9/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/90/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/91/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/92/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/93/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/94/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/95/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/96/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/97/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/98/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/99/occurrence/2> ;
+    ns1:occursAtExposition <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/1/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/10/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/11/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/12/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/13/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/14/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/15/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/16/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/2/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/3/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/4/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/5/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/6/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/7/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/8/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/9/occurrence/1> ;
+    ns1:occursAtGradient <https://environment.ld.admin.ch/wald/waldgesellschaften/gradient/1/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/gradient/2/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/gradient/3/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/gradient/4/occurrence/2>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/gradient/5/occurrence/2> ;
+    ns1:requirement "?"^^xsd:string ;
+    ns1:shortname "Typischer Hainsimsen-Bu-Wald"@de,
+        "?"@fr,
+        "?"@it .
+

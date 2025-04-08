@@ -20,7 +20,6 @@ nais = pd.read_csv(DIMENSIONFILE, encoding="utf8", sep=",")
 link = pd.read_csv(LINKFILE, encoding="utf8", sep=",")
 
 terms_df = pd.merge(nais, link, how="inner", on=["NAIS_ID", "NAIS_ID"])
-print(terms_df)
 
 with open(CONFIGFILE) as file:
     sd_yaml = yaml.safe_load(file)

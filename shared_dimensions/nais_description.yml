@@ -19,14 +19,9 @@ Terms:
   identifier-field: NAIS_ID
   name-field: NAIS_NAME
   multilingual: True
-
-  links-to-other-terms:
-    NAIS_MAIN_VARIANT_ID:
-      property: http://schema.org/isPartOf
-    GRADIENT_ID:
-      property: /hasGrad
-    NAIS_INTENSITY:
-      property: /hasgradIntensity
+  
+  mapping:
+    
 
   other-fields:
     NAIS_SHORTNAME:

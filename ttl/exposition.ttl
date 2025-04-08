@@ -1,0 +1,225 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix meta: <https://cube.link/meta/> .
+@prefix ns1: <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix schema1: <http://schema.org/> .
+@prefix sd_md: <https://cube-creator.zazuko.com/shared-dimensions/vocab#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ns1:1 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 1 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition> ;
+    schema1:name "N - NNO"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 25 ;
+    ns1:startswith 1 .
+
+ns1:10 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 10 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition> ;
+    schema1:name "SSW - SW"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 250 ;
+    ns1:startswith 226 .
+
+ns1:11 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 11 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition> ;
+    schema1:name "SW - WSW"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 275 ;
+    ns1:startswith 251 .
+
+ns1:12 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 12 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition> ;
+    schema1:name "WSW - W"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 300 ;
+    ns1:startswith 276 .
+
+ns1:13 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 13 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition> ;
+    schema1:name "W - WNW"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 325 ;
+    ns1:startswith 301 .
+
+ns1:14 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 14 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition> ;
+    schema1:name "WNW - NW"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 350 ;
+    ns1:startswith 326 .
+
+ns1:15 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 15 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition> ;
+    schema1:name "NW - NNW"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 375 ;
+    ns1:startswith 351 .
+
+ns1:16 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 16 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition> ;
+    schema1:name "NNW - N"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 400 ;
+    ns1:startswith 376 .
+
+ns1:2 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 2 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition> ;
+    schema1:name "NNO - NO"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 50 ;
+    ns1:startswith 26 .
+
+ns1:3 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 3 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition> ;
+    schema1:name "NO - ONO"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 75 ;
+    ns1:startswith 51 .
+
+ns1:4 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 4 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition> ;
+    schema1:name "ONO - O"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 100 ;
+    ns1:startswith 76 .
+
+ns1:5 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 5 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition> ;
+    schema1:name "O - OSO"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 125 ;
+    ns1:startswith 101 .
+
+ns1:6 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 6 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition> ;
+    schema1:name "OSO - SO"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 150 ;
+    ns1:startswith 126 .
+
+ns1:7 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 7 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition> ;
+    schema1:name "SO - SSO"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 175 ;
+    ns1:startswith 151 .
+
+ns1:8 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 8 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition> ;
+    schema1:name "SSO - S"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 200 ;
+    ns1:startswith 176 .
+
+ns1:9 a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 9 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/exposition> ;
+    schema1:name "S - SSW"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    ns1:endswith 225 ;
+    ns1:startswith 201 .
+
+<https://environment.ld.admin.ch/wald/waldgesellschaften/exposition> a schema1:DefinedTermSet,
+        meta:SharedDimension ;
+    dct:contributor [ schema1:email "joshua.hirt@bafu.admin.ch"^^xsd:string ;
+            schema1:name "joshua hirt"^^xsd:string ] ;
+    dct:title "Exposition"@de,
+        "Exposition"@en,
+        "Exposition"@fr,
+        "Esposizione"@it ;
+    schema1:description "Nais"@de,
+        "Exposition as in described by NAIS"@en,
+        "Nais"@fr,
+        "Nais"@it ;
+    schema1:hasDefinedTerm ns1:1,
+        ns1:10,
+        ns1:11,
+        ns1:12,
+        ns1:13,
+        ns1:14,
+        ns1:15,
+        ns1:16,
+        ns1:2,
+        ns1:3,
+        ns1:4,
+        ns1:5,
+        ns1:6,
+        ns1:7,
+        ns1:8,
+        ns1:9 ;
+    schema1:identifier "https://environment.ld.admin.ch/wald/waldgesellschaften/exposition" ;
+    schema1:name "Exposition"@de,
+        "Exposition"@en,
+        "Exposition"@fr,
+        "Esposizione"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    sh:property [ qudt:scaleType qudt:Nominal ;
+            schema1:name "Exposition"@de,
+                "Exposition"@en,
+                "Exposition"@fr,
+                "Esposizione"@it ] .
+

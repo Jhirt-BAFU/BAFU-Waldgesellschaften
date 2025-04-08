@@ -35,11 +35,13 @@ def main(environment: str):
     cube_uris = ["https://environment.ld.admin.ch/foen/test_target/cube/target_1/1",
                  "https://communication.ld.admin.ch/ofcom/test_target/cube/target_ofcom/1",
                  "https://environment.ld.admin.ch/foen/test_target/cube/target_mfm_u/1",
-                 "https://environment.ld.admin.ch/foen/test_target/cube/target_soil/1"]
+                 "https://environment.ld.admin.ch/foen/test_target/cube/target_soil/1",
+                 "https://environment.ld.admin.ch/foen/test_target/cube/target_future/1"]
     cube_dirs = ["./co2_limits",
                  "./ofcom_limits",
                  "./mfm-u_limits",
-                 "./soil_limits"]
+                 "./soil_limits",
+                 "./co2_future"]
 
     for cb_r, cb_dr in zip(cube_uris, cube_dirs):
         check_and_upload(cb_r, cb_dr, environment)
