@@ -1,5 +1,5 @@
-SISFR_NR,NAME_LAT,NAME_DE,NAME_FR,NAME_IT,CATEGORY,WIKIDATA_URI
-100,Abies alba,Tanne,Sapin,Abete bianco,1,https://www.wikidata.org/wiki/Q146992
+SISFR_NR,NAME_LAT,NAME_DE,NAME_FR,NAME_IT,CATEGORY,WIKIDATA_URI,IS_FOREIGN,AT_DISEASE_RISK
+100,Abies alba,Tanne,Sapin,Abete bianco,1,https://www.wikidata.org/wiki/Q146992,0,0
 150,Abutilon theophrasti,Chinesische Samtpappel,Abutilon de Théophraste,Cencio molle,,
 160,Acacia dealbata,Falsche Mimose,Mimosa blanchâtre,,,
 200,Acalypha virginica,Virginisches Nesselblatt,Acalypha de Virginie,Acalifa,,

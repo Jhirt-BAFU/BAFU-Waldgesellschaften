@@ -1,0 +1,30 @@
+PLANT_PROPERTY_ID,LABEL_DE,LABEL_FR,LABEL_IT
+1,Hochstaudenflur,?,?
+2,basisch,?,?
+3,extrem basisch,?,?
+4,extrem trocken,?,?
+5,feucht,?,?
+6,frisch,?,?
+7,laurophyll,?,?
+8,mittel,?,?
+9,mittel bis feucht,?,?
+10,"mittel, luftfeucht",?,?
+11,mässig basisch,?,?
+12,mässig feucht,?,?
+13,mässig trocken,?,?
+14,nass,?,?
+15,nährstoffreich,?,?
+16,oberflächlich sauer (Moderzeiger),?,?
+17,sauer,?,?
+18,sauer Nadelwald,?,?
+19,sehr feucht,?,?
+20,sehr nährstoffreich,?,?
+21,stark sauer,?,?
+22,säurezeigende Moose,?,?
+23,tonig-schwere Böden,?,?
+24,trocken,?,?
+25,wechselfeucht oder -trocken,?,?
+26,wechselfeucht,?,?
+27,wechseltrocken,?,?
+28,wechselnass,?,?
+29,weitere,?,?
