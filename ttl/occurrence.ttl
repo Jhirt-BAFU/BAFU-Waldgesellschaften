@@ -1,0 +1,62 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix meta: <https://cube.link/meta/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix schema1: <http://schema.org/> .
+@prefix sd_md: <https://cube-creator.zazuko.com/shared-dimensions/vocab#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://environment.ld.admin.ch/wald/waldgesellschaften/occurrence/0> a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 0 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/occurrence> ;
+    schema1:name "seltenes Vorkommen"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime .
+
+<https://environment.ld.admin.ch/wald/waldgesellschaften/occurrence/1> a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 1 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/occurrence> ;
+    schema1:name "Hauptvorkommen"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime .
+
+<https://environment.ld.admin.ch/wald/waldgesellschaften/occurrence/2> a schema1:DefinedTerm,
+        sd_md:SharedDimensionTerm ;
+    schema1:identifier 2 ;
+    schema1:inDefinedTermSet <https://environment.ld.admin.ch/wald/waldgesellschaften/occurrence> ;
+    schema1:name "Nebenvorkommen"@de,
+        "?"@fr,
+        "?"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime .
+
+<https://environment.ld.admin.ch/wald/waldgesellschaften/occurrence> a schema1:DefinedTermSet,
+        meta:SharedDimension ;
+    dct:contributor [ schema1:email "joshua.hirt@bafu.admin.ch"^^xsd:string ;
+            schema1:name "joshua hirt"^^xsd:string ] ;
+    dct:title "Vorkommen"@de,
+        "Occurrence"@en,
+        "Occurrence"@fr,
+        "Occorrenza"@it ;
+    schema1:description "Nais"@de,
+        "Occurence as in described by NAIS"@en,
+        "Nais"@fr,
+        "Nais"@it ;
+    schema1:hasDefinedTerm <https://environment.ld.admin.ch/wald/waldgesellschaften/occurrence/0>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/occurrence/1>,
+        <https://environment.ld.admin.ch/wald/waldgesellschaften/occurrence/2> ;
+    schema1:identifier "https://environment.ld.admin.ch/wald/waldgesellschaften/occurrence" ;
+    schema1:name "Vorkommen"@de,
+        "Occurrence"@en,
+        "Occurrence"@fr,
+        "Occorrenza"@it ;
+    schema1:validFrom "2025-02-05T00:00:00+00:00"^^xsd:dateTime ;
+    sh:property [ qudt:scaleType qudt:Nominal ;
+            schema1:name "Vorkommen"@de,
+                "Occurrence"@en,
+                "Occurrence"@fr,
+                "Occorrenza"@it ] .
+

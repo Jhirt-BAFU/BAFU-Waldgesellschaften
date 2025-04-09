@@ -1,0 +1,101 @@
+base <https://environment.ld.admin.ch/foen/waldgesellschaften/> 
+@prefix schema: <http://schema.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+<1> rdf:type <Waldgesellschaft> ;
+    schema:name "Typischer Hainsimsen-Buchenwald"@de,
+                "Hêtraie à Luzule des forêts typique"@fr ; 
+    schema:identifier "1" .
+
+
+<1> <hasExposition> <exposition/1/intensity/1> .
+<1> <hasExposition> <exposition/2/intensity/1> .
+<1> <hasExposition> <exposition/3/intensity/1> .
+<1> <hasExposition> <exposition/4/intensity/1> .
+
+<exposition/1/intensity/0> rdf:type <FrequencyExposition> ;
+    schema:intensity <intensity_level/0> ;
+    <exposition> <exposition/1> .
+<exposition/2/intensity/0> schema:intensity <intensity_level/0> ;
+    <exposition> <exposition/2> .
+<exposition/3/intensity/0> schema:intensity <intensity_level/0> ;
+    <exposition> <exposition/3> .
+<exposition/4/intensity/0> schema:intensity <intensity_level/0> ;
+    <exposition> <exposition/4> .
+<exposition/1/intensity/1> schema:intensity <intensity_level/1> ;
+    <exposition> <exposition/1> .
+<exposition/2/intensity/1> schema:intensity <intensity_level/1> ;
+    <exposition> <exposition/2> .
+<exposition/3/intensity/1> schema:intensity <intensity_level/1> ;
+    <exposition> <exposition/3> .
+<exposition/4/intensity/1> schema:intensity <intensity_level/1> ;
+    <exposition> <exposition/4> .
+<exposition/1/intensity/2> schema:intensity <intensity_level/2> ;
+    <exposition> <exposition/1> .
+<exposition/2/intensity/2> schema:intensity <intensity_level/2> ;
+    <exposition> <exposition/2> .
+<exposition/3/intensity/2> schema:intensity <intensity_level/2> ;
+    <exposition> <exposition/3> .
+<exposition/4/intensity/2> schema:intensity <intensity_level/2> ;
+    <exposition> <exposition/4> .
+
+
+<exposition> rdf:type schema:Property ;
+    schema:name "Occurence of a thing in a distinct geographical aspect / exposition" .
+
+
+<Exposition> rdf:type rdfs:Class .
+
+<Gradient> rdf:type rdfs:Class .
+
+<Intensity> rdf:type rdfs:Class .
+
+
+<exposition/1> rdf:type <Exposition> ;
+    schema:name "Nord - Nord-Nordost"@de ;
+    schema:identifier 1 ;
+    schema:alternateName "N - NNO" ;
+    schema:minValue 1 ;
+    schema:maxValue 25 .
+
+<exposition/2> rdf:type <Exposition> ;
+    schema:name "..."@de ;
+    schema:identifier 2 ;
+    schema:alternateName "NNO - NO" ;
+    schema:minValue 26 ;
+    schema:maxValue 50 .
+
+<exposition/3> rdf:type <Exposition> ;
+    schema:name "..."@de ;
+    schema:identifier 3 ;
+    schema:alternateName "NO - ONO" ;
+    schema:minValue 51 ;
+    schema:maxValue 75 .
+
+<exposition/4> rdf:type <Exposition> ;
+    schema:name "..."@de ;
+    schema:identifier 4 ;
+    schema:alternateName "ONO - O" ;
+    schema:minValue 76 ;
+    schema:maxValue 100 .
+
+<gradient/1> rdf:type <Gradient> ;
+    schema:name "Hangneigung"@de ;
+    schema:identifier 1 ;
+    schema:alternateName "" ;
+    schema:minValue 0 ;
+    schema:maxValue 10 .
+
+<intensity_level/0> rdf:type <Intensity> ;
+    schema:identifier 0 ;
+    schema:name "Seltenes vorkommen"@de .
+
+<intensity_level/1> rdf:type <Intensity> ;
+    schema:identifier 1 ;
+    schema:name "Hauptvorkommen"@de .
+
+<intensity_level/2> rdf:type <Intensity> ;
+    schema:identifier 2 ;
+    schema:name "Nebenvorkommen"@de .
+

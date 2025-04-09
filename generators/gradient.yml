@@ -1,0 +1,31 @@
+Identifier: https://environment.ld.admin.ch/wald/waldgesellschaften/gradient
+Name:
+  en: Gradient
+  fr: L'inclinaison
+  de: Hangneigung
+  it: Pendenza
+# Description is optional
+Description:
+  en: Gradient as in described by NAIS
+  fr: Nais
+  de: Nais
+  it: Nais
+# Valid-from is optional, it is a date/time value  
+# Note: it is currently optional, but might need to become mandatory as validFrom, and later validThrough, are used to make a SD and its term 'deprecated'
+Valid-from: 2025-02-05T00:00:00Z
+# Contributor is optional, it is now added by the Cube Creator when creating a new SD
+Contributor:
+  name: joshua hirt
+  email: joshua.hirt@bafu.admin.ch
+Terms:
+  identifier-field: GRADIENT_ID
+  name-field: SECTOR_LABEL
+  multilingual: True
+
+  other-fields:
+    GRADIENT_START:
+      URI: /startswith
+      datatype: integer
+    GRADIENT_END:
+      URI: /endswith
+      datatype: integer
