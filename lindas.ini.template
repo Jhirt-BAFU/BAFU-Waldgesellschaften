@@ -1,9 +1,4 @@
-[TEST]
-endpoint=@@ENDPOINT@@
-username=@@USERNAME@@
-password=@@PASSWORD@@
-
-[INT]
+[@@ENVIRONMENT@@]
 endpoint=@@ENDPOINT@@
 username=@@USERNAME@@
 password=@@PASSWORD@@

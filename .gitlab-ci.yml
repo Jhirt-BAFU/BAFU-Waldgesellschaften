@@ -1,4 +1,11 @@
-image: python:3.11
+default:
+  image: python:3.11
+  before_script:
+    - sed -e 's/@@USERNAME@@/'$USERNAME'/' -e 's/@@PASSWORD@@/'$PASSWORD'/' -e 's!@@ENDPOINT@@!'$ENDPOINT'!' -e 's/@@ENVIRONMENT@@/'$CI_ENVIRONMENT_NAME'/' lindas.ini.template > lindas.ini
+    - echo "Installing dependencies..."
+    - pip install pylindas -U
+    - echo "Dependencies installed... Check for cubes..."
+
 stages:          # List of stages for jobs, and their order of execution
   - deploy
 
@@ -8,10 +15,6 @@ deploy-job-TEST:      # This job runs in the deployment stage on TEST.
   environment: 
     name: TEST
   script:
-    - sed -e 's/@@USERNAME@@/'$USERNAME'/' -e 's/@@PASSWORD@@/'$PASSWORD'/' -e 's/@@ENDPOINT@@/'$ENDPOINT'/' lindas.ini.template > lindas.ini
-    - echo "Installing dependencies..."
-    - pip install pylindas -U
-    - echo "Dependencies installed... Check for cubes..."
     - python3 main.py
     - echo "Check successful."
 
@@ -20,9 +23,5 @@ deploy-job-INT:      # This job runs in the deployment stage on INT.
   environment:
     name: INT
   script:
-    - sed -e 's/@@USERNAME@@/'$USERNAME'/' -e 's/@@PASSWORD@@/'$PASSWORD'/' -e 's/@@ENDPOINT@@/'$ENDPOINT'/' lindas.ini.template > lindas.ini
-    - echo "Installing dependencies..."
-    - pip install pylindas -U
-    - echo "Dependencies installed... Check for cubes..."
     - python3 main.py
     - echo "Check successful."
