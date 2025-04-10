@@ -14,6 +14,8 @@ deploy-job-TEST:      # This job runs in the deployment stage on TEST.
   stage: deploy  
   environment: 
     name: TEST
+  rules:
+    - if: $CI_COMMIT_BRANCH != "main"
   script:
     - python3 main.py
     - echo "Check successful."
@@ -22,6 +24,8 @@ deploy-job-INT:      # This job runs in the deployment stage on INT.
   stage: deploy
   environment:
     name: INT
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
   script:
     - python3 main.py
     - echo "Check successful."
