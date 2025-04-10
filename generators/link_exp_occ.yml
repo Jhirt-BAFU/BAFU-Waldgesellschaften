@@ -1,4 +1,4 @@
-Identifier: https://environment.ld.admin.ch/wald/waldgesellschaften
+Identifier: https://ld.admin.ch/wald/waldgesellschaften
 Name:
   en: exp_occ
   fr: exp_occ
@@ -23,10 +23,10 @@ Terms:
   mapping:
     EXPOSITION_ID:
       type: additive
-      base: https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/
+      base: https://ld.admin.ch/wald/waldgesellschaften/exposition/
     NAIS_INTENSITY:
       type: additive
-      base: https://environment.ld.admin.ch/wald/waldgesellschaften/occurrence/
+      base: https://ld.admin.ch/wald/waldgesellschaften/occurrence/
 
   other-fields:
     EXPOSITION_ID:

@@ -1,4 +1,4 @@
-Identifier: https://environment.ld.admin.ch/wald/waldgesellschaften
+Identifier: https://ld.admin.ch/wald/waldgesellschaften
 Name:
   en: grad_occ
   fr: grad_occ
@@ -23,10 +23,10 @@ Terms:
   mapping:
     GRADIENT_ID:
       type: additive
-      base: https://environment.ld.admin.ch/wald/waldgesellschaften/gradient/
+      base: https://ld.admin.ch/wald/waldgesellschaften/gradient/
     NAIS_INTENSITY:
       type: additive
-      base: https://environment.ld.admin.ch/wald/waldgesellschaften/occurrence/
+      base: https://ld.admin.ch/wald/waldgesellschaften/occurrence/
 
   other-fields:
     GRADIENT_ID:

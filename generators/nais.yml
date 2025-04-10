@@ -1,4 +1,4 @@
-Identifier: https://environment.ld.admin.ch/wald/waldgesellschaften
+Identifier: https://ld.admin.ch/wald/waldgesellschaften
 Name:
   en: Waldgesellschaften
   fr: Waldgesellschaften
@@ -23,13 +23,13 @@ Terms:
   mapping:
     ALT:
       type: concept
-      replacement-automated: https://environment.ld.admin.ch/wald/waldgesellschaften/altitude/{ALTITUDE_ID}/occurrence/{NAIS_INTENSITY_ALT}
+      replacement-automated: https://ld.admin.ch/wald/waldgesellschaften/altitude/{ALTITUDE_ID}/occurrence/{NAIS_INTENSITY_ALT}
     EXP:
       type: concept
-      replacement-automated: https://environment.ld.admin.ch/wald/waldgesellschaften/exposition/{EXPOSITION_ID}/occurrence/{NAIS_INTENSITY_EXP}
+      replacement-automated: https://ld.admin.ch/wald/waldgesellschaften/exposition/{EXPOSITION_ID}/occurrence/{NAIS_INTENSITY_EXP}
     GRAD:
       type: concept
-      replacement-automated: https://environment.ld.admin.ch/wald/waldgesellschaften/gradient/{GRADIENT_ID}/occurrence/{NAIS_INTENSITY_GRAD}
+      replacement-automated: https://ld.admin.ch/wald/waldgesellschaften/gradient/{GRADIENT_ID}/occurrence/{NAIS_INTENSITY_GRAD}
 
   other-fields:
     NAIS_SHORTNAME:

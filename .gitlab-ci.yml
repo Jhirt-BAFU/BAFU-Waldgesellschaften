@@ -8,7 +8,7 @@ deploy-job-TEST:      # This job runs in the deployment stage on TEST.
   environment: 
     name: TEST
   script:
-    - sed -e 's/@@USERNAME@@/'$USERNAME'/' -e 's/@@PASSWORD@@/'$PASSWORD'/' lindas.ini.template > lindas.ini
+    - sed -e 's/@@USERNAME@@/'$USERNAME'/' -e 's/@@PASSWORD@@/'$PASSWORD'/' -e 's/@@ENDPOINT@@/'$ENDPOINT'/' lindas.ini.template > lindas.ini
     - echo "Installing dependencies..."
     - pip install pylindas -U
     - echo "Dependencies installed... Check for cubes..."
@@ -20,7 +20,7 @@ deploy-job-INT:      # This job runs in the deployment stage on INT.
   environment:
     name: INT
   script:
-    - sed -e 's/@@USERNAME@@/'$USERNAME'/' -e 's/@@PASSWORD@@/'$PASSWORD'/' lindas.ini.template > lindas.ini
+    - sed -e 's/@@USERNAME@@/'$USERNAME'/' -e 's/@@PASSWORD@@/'$PASSWORD'/' -e 's/@@ENDPOINT@@/'$ENDPOINT'/' lindas.ini.template > lindas.ini
     - echo "Installing dependencies..."
     - pip install pylindas -U
     - echo "Dependencies installed... Check for cubes..."
