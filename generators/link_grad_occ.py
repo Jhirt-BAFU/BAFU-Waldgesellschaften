@@ -19,7 +19,7 @@ grad = pd.read_csv(DIMENSIONFILE, encoding="utf8", sep=",")
 alt = pd.read_csv(FILE2, encoding="utf8", sep=",")
 terms_df = pd.merge(grad, alt, how="cross")
 
-terms_df["COUNT"] = "exposition" + "/" + terms_df["GRADIENT_ID"].astype(str) + "/" + "occurrence"+ "/" + terms_df["NAIS_INTENSITY"].astype(str)
+terms_df["COUNT"] = "gradient" + "/" + terms_df["GRADIENT_ID"].astype(str) + "/" + "occurrence"+ "/" + terms_df["NAIS_INTENSITY"].astype(str)
 
 with open(CONFIGFILE) as file:
     sd_yaml = yaml.safe_load(file)
