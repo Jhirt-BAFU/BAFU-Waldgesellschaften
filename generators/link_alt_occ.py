@@ -21,7 +21,6 @@ terms_df = pd.merge(occ, alt, how="cross")
 
 terms_df["COUNT"] = "altitude" + "/" + terms_df["ALTITUDE_ID"].astype(str) + "/" + "occurrence"+ "/" + terms_df["NAIS_INTENSITY"].astype(str)
 
-print(terms_df["COUNT"])
 with open(CONFIGFILE) as file:
     sd_yaml = yaml.safe_load(file)
 
