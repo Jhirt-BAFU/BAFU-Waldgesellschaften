@@ -46,20 +46,22 @@ def upload_ttl(filename: Union[str,list], db_file: str, environment: str, graph_
         if clear_graph and graph_uri:
             #if graph_URI is Null or not given as an arugment, conn.clear clears the whole database, we are not risking that.
             conn.clear(graph_uri=graph_uri)
-        conn.commit()
-        conn.begin()
         if isinstance(filename, str):
             conn.add(stardog.content.File(file=filename), graph_uri=graph_uri)
+            conn.commit()
         else:
+            conn.commit()
             for f in filename:
+                conn.begin()
                 print(f"uploading {f}")
                 conn.add(stardog.content.File(file=str(f)), graph_uri=graph_uri)
-        conn.commit()
+                conn.commit()
 
 def uploadt(environment: str, graph: str) -> None:
     paths = Path("ttl").glob("*.ttl")
     abs_paths = [str(f.resolve()) for f in paths]
-    upload_ttl(filename = abs_paths, db_file="lindas.ini",environment=environment, graph_uri=graph, clear_graph=True)
+    for files in abs_paths:
+        upload.upload_ttl(filename = files, db_file="lindas.ini",environment=environment, graph_uri=graph, clear_graph=False)
 
 def main(environment: str, graph: str):
     for program in Path("generators").glob("*.py"):
