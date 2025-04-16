@@ -46,6 +46,8 @@ def upload_ttl(filename: Union[str,list], db_file: str, environment: str, graph_
         if clear_graph and graph_uri:
             #if graph_URI is Null or not given as an arugment, conn.clear clears the whole database, we are not risking that.
             conn.clear(graph_uri=graph_uri)
+        conn.commit()
+        conn.begin()
         if isinstance(filename, str):
             conn.add(stardog.content.File(file=filename), graph_uri=graph_uri)
         else:
