@@ -46,12 +46,17 @@ def upload_ttl(filename: Union[str,list], db_file: str, environment: str, graph_
         if clear_graph and graph_uri:
             #if graph_URI is Null or not given as an arugment, conn.clear clears the whole database, we are not risking that.
             conn.clear(graph_uri=graph_uri)
+
+        def _add_file(file: str, graph_uri: str):
+            print(f"uploading: {file}")
+            conn.add(stardog.content.File(file=file), graph_uri=graph_uri)
+
         if isinstance(filename, str):
-            conn.add(stardog.content.File(file=filename), graph_uri=graph_uri)
+            _add_file(file=filename, graph_uri=graph_uri)
+            
         else:
             for f in filename:
-                print(f"Uploading {str(f)} ...")
-                conn.add(stardog.content.File(file=str(f)), graph_uri=graph_uri)
+                _add_file(file=f, graph_uri=graph_uri)
         conn.commit()
 
 # TODO: remove live patch for upload function - once upstream PR is merged
@@ -60,10 +65,6 @@ upload.upload_ttl = upload_ttl
 def uploadt(environment: str, graph: str) -> None:
     paths = Path("ttl").glob("*.ttl")
     abs_paths = [str(f.resolve()) for f in paths]
-    print('type abspath')
-    print(type(abs_paths))
-    print('type abspath[0]')
-    print(type(abs_paths[0]))
     upload.upload_ttl(filename = abs_paths, db_file="lindas.ini",environment=environment, graph_uri=graph, clear_graph=True)
 
 def main(environment: str, graph: str):
