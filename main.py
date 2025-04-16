@@ -19,7 +19,7 @@ def uploadt(environment: str, graph: str) -> None:
     paths = Path("ttl").glob("*.ttl")
     abs_paths = [f.resolve() for f in paths]
     for file in abs_paths:
-            upload.upload_ttl(filename= str(file), db_file="lindas.ini",environment=environment, graph_uri=graph)
+            upload.upload_ttl(filename= str(file), db_file="lindas.ini",environment=environment, graph_uri=graph, clear_graph = True)
 
 def main(environment: str, graph: str):
     for program in Path("generators").glob("*.py"):
