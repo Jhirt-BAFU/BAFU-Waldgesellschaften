@@ -1,9 +1,9 @@
 Identifier: https://ld.admin.ch/wald/waldgesellschaften
 Name:
-  en: Waldgesellschaften
-  fr: Waldgesellschaften
+  en: Forest Associations
+  fr: Associations Forestières
   de: Waldgesellschaften
-  it: Waldgesellschaften
+  it: 
 # Description is optional
 Description:
   fr: Nais
@@ -30,6 +30,9 @@ Terms:
     GRAD:
       type: concept
       replacement-automated: https://ld.admin.ch/wald/waldgesellschaften/gradient/{GRADIENT_ID}/occurrence/{NAIS_INTENSITY_GRAD}
+    PLANT:
+      type: concept
+      replacement-automated: https://ld.admin.ch/wald/waldgesellschaften/plant/{SISFR_NR}/plantoccurrence/{NAIS_INTENSITY_PLANT}
     NAIS_MAIN_VARIANT_ID:
       type: additive
       base: https://ld.admin.ch/wald/waldgesellschaften/maintype/
@@ -61,5 +64,8 @@ Terms:
       datatype: URI
     EXP:
       URI: /occursAtExposition
+      datatype: URI
+    PLANT:
+      URI: /hasPlant
       datatype: URI
     

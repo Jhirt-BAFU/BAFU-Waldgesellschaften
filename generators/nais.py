@@ -17,22 +17,28 @@ SHAREDDIMENSIONSHAPE = "https://raw.githubusercontent.com/Kronmar-Bafu/lindas-py
 LINK1 = os.path.join(BASEDIR, "../data/link_nais_altitude.csv")
 LINK2 = os.path.join(BASEDIR, "../data/link_nais_exposition.csv")
 LINK3 = os.path.join(BASEDIR, "../data/link_nais_gradient.csv")
+LINK4 = os.path.join(BASEDIR, "../data/link_nais_plant.csv")
 
 terms_df = pd.read_csv(DIMENSIONFILE, encoding="utf8", sep=",")
 alt = pd.read_csv(LINK1, encoding="utf8", sep=",")
 exp = pd.read_csv(LINK2, encoding="utf8", sep=",")
 grad = pd.read_csv(LINK3, encoding="utf8", sep=",")
+plant = pd.read_csv(LINK4, encoding="utf8", sep=",")
 
 alt = alt[alt["NAIS_INTENSITY_LEVEL"] != 0].rename(columns={"NAIS_INTENSITY_LEVEL": "NAIS_INTENSITY_ALT"})
 exp = exp[exp["NAIS_INTENSITY_LEVEL"] != 0].rename(columns={"NAIS_INTENSITY_LEVEL": "NAIS_INTENSITY_EXP"})
 grad = grad[grad["NAIS_INTENSITY"] != 0].rename(columns={"NAIS_INTENSITY": "NAIS_INTENSITY_GRAD"})
+plant = plant.rename(columns={"INTENSITY_ID": "NAIS_INTENSITY_PLANT"})
 
-terms_df = pd.merge(terms_df, alt, how = "outer", on="NAIS_ID")
-terms_df = pd.merge(terms_df, exp, how = "outer", on="NAIS_ID")
-terms_df = pd.merge(terms_df, grad, how = "outer", on="NAIS_ID")
+terms_df = pd.merge(terms_df, alt, how = "left", on="NAIS_ID")
+terms_df = pd.merge(terms_df, exp, how = "left", on="NAIS_ID")
+terms_df = pd.merge(terms_df, grad, how = "left", on="NAIS_ID")
+terms_df = pd.merge(terms_df, plant, how = "left", on="NAIS_ID")
+
 terms_df["ALT"] =""
 terms_df["EXP"]=""
 terms_df["GRAD"]=""
+terms_df["PLANT"]=""
 
 
 with open(CONFIGFILE) as file:
