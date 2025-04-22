@@ -1,4 +1,5 @@
-Identifier: https://ld.admin.ch/wald/waldgesellschaften
+Identifier: https://ld.admin.ch/wald/waldgesellschaften/exposition/occurrence
+Base: https://ld.admin.ch/wald/waldgesellschaften
 Name:
   en: exp_occ
   fr: exp_occ
@@ -19,6 +20,7 @@ Contributor:
   email: joshua.hirt@bafu.admin.ch
 Terms:
   identifier-field: COUNT
+  name-field: COUNT
 
   mapping:
     EXPOSITION_ID:

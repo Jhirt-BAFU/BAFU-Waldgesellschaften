@@ -30,14 +30,21 @@ Terms:
     GRAD:
       type: concept
       replacement-automated: https://ld.admin.ch/wald/waldgesellschaften/gradient/{GRADIENT_ID}/occurrence/{NAIS_INTENSITY_GRAD}
+    NAIS_MAIN_VARIANT_ID:
+      type: additive
+      base: https://ld.admin.ch/wald/waldgesellschaften/maintype/
+
 
   other-fields:
+    NAIS_MAIN_VARIANT_ID:
+     URI: http://schema.org/isPartOf 
+     datatype: URI
     NAIS_SHORTNAME:
-      URI: /shortname
+      URI: http://schema.org/alternateName
       datatype: string
       multilingual: TRUE
     FOREST_LABEL:
-      URI: /label
+      URI: http://www.w3.org/2000/01/rdf-schema#label 
       datatype: string
       multilingual: TRUE
     GRAPHICS_FILENAME:
