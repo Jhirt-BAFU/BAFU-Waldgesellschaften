@@ -18,7 +18,7 @@ Contributor:
   name: joshua hirt
   email: joshua.hirt@bafu.admin.ch
 Terms:
-  identifier-field: GRADIENT_ID
+  identifier-field: GRAD_IDENTIFIER
   name-field: SECTOR_LABEL
   multilingual: True
 

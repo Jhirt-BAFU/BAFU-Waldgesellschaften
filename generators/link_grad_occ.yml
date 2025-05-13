@@ -23,7 +23,7 @@ Terms:
   name-field: COUNT
 
   mapping:
-    GRADIENT_ID:
+    GRAD_IDENTIFIER:
       type: additive
       base: https://ld.admin.ch/wald/waldgesellschaften/gradient/
     NAIS_INTENSITY:
@@ -31,7 +31,7 @@ Terms:
       base: https://ld.admin.ch/wald/waldgesellschaften/occurrence/
 
   other-fields:
-    GRADIENT_ID:
+    GRAD_IDENTIFIER:
       URI: /hasGradient
       datatype: URI
     NAIS_INTENSITY:

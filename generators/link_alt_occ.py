@@ -19,7 +19,7 @@ occ = pd.read_csv(DIMENSIONFILE, encoding="utf8", sep=",")
 alt = pd.read_csv(FILE2, encoding="utf8", sep=",")
 terms_df = pd.merge(occ, alt, how="cross")
 
-terms_df["COUNT"] = "altitude" + "/" + terms_df["ALTITUDE_ID"].astype(str) + "/" + "occurrence"+ "/" + terms_df["NAIS_INTENSITY"].astype(str)
+terms_df["COUNT"] = "altitude" + "/" + terms_df["ALT_IDENTIFIER"].astype(str) + "/" + "occurrence"+ "/" + terms_df["NAIS_INTENSITY"].astype(str)
 
 with open(CONFIGFILE) as file:
     sd_yaml = yaml.safe_load(file)

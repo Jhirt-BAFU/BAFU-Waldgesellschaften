@@ -23,7 +23,7 @@ Terms:
   name-field: COUNT
 
   mapping:
-    EXPOSITION_ID:
+    EXP_IDENTIFIER:
       type: additive
       base: https://ld.admin.ch/wald/waldgesellschaften/exposition/
     NAIS_INTENSITY:
@@ -31,7 +31,7 @@ Terms:
       base: https://ld.admin.ch/wald/waldgesellschaften/occurrence/
 
   other-fields:
-    EXPOSITION_ID:
+    EXP_IDENTIFIER:
       URI: /hasExposition
       datatype: URI
     NAIS_INTENSITY:

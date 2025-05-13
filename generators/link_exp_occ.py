@@ -19,7 +19,7 @@ exp = pd.read_csv(DIMENSIONFILE, encoding="utf8", sep=",")
 alt = pd.read_csv(FILE2, encoding="utf8", sep=",")
 terms_df = pd.merge(exp, alt, how="cross")
 
-terms_df["COUNT"] = "exposition" + "/" + terms_df["EXPOSITION_ID"].astype(str) + "/" + "occurrence"+ "/" + terms_df["NAIS_INTENSITY"].astype(str)
+terms_df["COUNT"] = "exposition" + "/" + terms_df["EXP_IDENTIFIER"].astype(str) + "/" + "occurrence"+ "/" + terms_df["NAIS_INTENSITY"].astype(str)
 
 with open(CONFIGFILE) as file:
     sd_yaml = yaml.safe_load(file)

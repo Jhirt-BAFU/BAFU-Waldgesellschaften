@@ -23,13 +23,13 @@ Terms:
   mapping:
     ALT:
       type: concept
-      replacement-automated: https://ld.admin.ch/wald/waldgesellschaften/altitude/{ALTITUDE_ID}/occurrence/{NAIS_INTENSITY_ALT}
+      replacement-automated: https://ld.admin.ch/wald/waldgesellschaften/altitude/{ALT_IDENTIFIER}/occurrence/{NAIS_INTENSITY_ALT}
     EXP:
       type: concept
-      replacement-automated: https://ld.admin.ch/wald/waldgesellschaften/exposition/{EXPOSITION_ID}/occurrence/{NAIS_INTENSITY_EXP}
+      replacement-automated: https://ld.admin.ch/wald/waldgesellschaften/exposition/{EXP_IDENTIFIER}/occurrence/{NAIS_INTENSITY_EXP}
     GRAD:
       type: concept
-      replacement-automated: https://ld.admin.ch/wald/waldgesellschaften/gradient/{GRADIENT_ID}/occurrence/{NAIS_INTENSITY_GRAD}
+      replacement-automated: https://ld.admin.ch/wald/waldgesellschaften/gradient/{GRAD_IDENTIFIER}/occurrence/{NAIS_INTENSITY_GRAD}
     PLANT:
       type: concept
       replacement-automated: https://ld.admin.ch/wald/waldgesellschaften/plant/{SISFR_NR}/plantoccurrence/{NAIS_INTENSITY_PLANT}

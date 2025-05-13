@@ -23,7 +23,7 @@ Terms:
   name-field: COUNT
 
   mapping:
-    ALTITUDE_ID:
+    ALT_IDENTIFIER:
       type: additive
       base: https://ld.admin.ch/wald/waldgesellschaften/altitude/
     NAIS_INTENSITY:
@@ -31,7 +31,7 @@ Terms:
       base: https://ld.admin.ch/wald/waldgesellschaften/occurrence/
 
   other-fields:
-    ALTITUDE_ID:
+    ALT_IDENTIFIER:
       URI: /hasAltitude
       datatype: URI
     NAIS_INTENSITY:

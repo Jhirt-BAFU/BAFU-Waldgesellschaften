@@ -1,127 +1,127 @@
-ALTITUDE_ID,ALTITUDE_START,ALTITUDE_END,ORIENTATION,ORIENTATION_STRING_DE,ORIENTATION_STRING_FR,ORIENTATION_STRING_IT
-1,200,250,EW,Ost- oder Westausrichtung,?,?
-2,251,300,EW,Ost- oder Westausrichtung,?,?
-3,301,350,EW,Ost- oder Westausrichtung,?,?
-4,351,400,EW,Ost- oder Westausrichtung,?,?
-5,401,450,EW,Ost- oder Westausrichtung,?,?
-6,451,500,EW,Ost- oder Westausrichtung,?,?
-7,501,550,EW,Ost- oder Westausrichtung,?,?
-8,551,600,EW,Ost- oder Westausrichtung,?,?
-9,601,650,EW,Ost- oder Westausrichtung,?,?
-10,651,700,EW,Ost- oder Westausrichtung,?,?
-11,701,750,EW,Ost- oder Westausrichtung,?,?
-12,751,800,EW,Ost- oder Westausrichtung,?,?
-13,801,850,EW,Ost- oder Westausrichtung,?,?
-14,851,900,EW,Ost- oder Westausrichtung,?,?
-15,901,950,EW,Ost- oder Westausrichtung,?,?
-16,951,1000,EW,Ost- oder Westausrichtung,?,?
-17,1001,1050,EW,Ost- oder Westausrichtung,?,?
-18,1051,1100,EW,Ost- oder Westausrichtung,?,?
-19,1101,1150,EW,Ost- oder Westausrichtung,?,?
-20,1151,1200,EW,Ost- oder Westausrichtung,?,?
-21,1201,1250,EW,Ost- oder Westausrichtung,?,?
-22,1251,1300,EW,Ost- oder Westausrichtung,?,?
-23,1301,1350,EW,Ost- oder Westausrichtung,?,?
-24,1351,1400,EW,Ost- oder Westausrichtung,?,?
-25,1401,1450,EW,Ost- oder Westausrichtung,?,?
-26,1451,1500,EW,Ost- oder Westausrichtung,?,?
-27,1501,1550,EW,Ost- oder Westausrichtung,?,?
-28,1551,1600,EW,Ost- oder Westausrichtung,?,?
-29,1601,1650,EW,Ost- oder Westausrichtung,?,?
-30,1651,1700,EW,Ost- oder Westausrichtung,?,?
-31,1701,1750,EW,Ost- oder Westausrichtung,?,?
-32,1751,1800,EW,Ost- oder Westausrichtung,?,?
-33,1801,1850,EW,Ost- oder Westausrichtung,?,?
-34,1851,1900,EW,Ost- oder Westausrichtung,?,?
-35,1901,1950,EW,Ost- oder Westausrichtung,?,?
-36,1951,2000,EW,Ost- oder Westausrichtung,?,?
-37,2001,2050,EW,Ost- oder Westausrichtung,?,?
-38,2051,2100,EW,Ost- oder Westausrichtung,?,?
-39,2101,2150,EW,Ost- oder Westausrichtung,?,?
-40,2151,2200,EW,Ost- oder Westausrichtung,?,?
-41,2201,2250,EW,Ost- oder Westausrichtung,?,?
-42,2251,2300,EW,Ost- oder Westausrichtung,?,?
-43,200,250,N,Nordausrichtung,?,?
-44,251,300,N,Nordausrichtung,?,?
-45,301,350,N,Nordausrichtung,?,?
-46,351,400,N,Nordausrichtung,?,?
-47,401,450,N,Nordausrichtung,?,?
-48,451,500,N,Nordausrichtung,?,?
-49,501,550,N,Nordausrichtung,?,?
-50,551,600,N,Nordausrichtung,?,?
-51,601,650,N,Nordausrichtung,?,?
-52,651,700,N,Nordausrichtung,?,?
-53,701,750,N,Nordausrichtung,?,?
-54,751,800,N,Nordausrichtung,?,?
-55,801,850,N,Nordausrichtung,?,?
-56,851,900,N,Nordausrichtung,?,?
-57,901,950,N,Nordausrichtung,?,?
-58,951,1000,N,Nordausrichtung,?,?
-59,1001,1050,N,Nordausrichtung,?,?
-60,1051,1100,N,Nordausrichtung,?,?
-61,1101,1150,N,Nordausrichtung,?,?
-62,1151,1200,N,Nordausrichtung,?,?
-63,1201,1250,N,Nordausrichtung,?,?
-64,1251,1300,N,Nordausrichtung,?,?
-65,1301,1350,N,Nordausrichtung,?,?
-66,1351,1400,N,Nordausrichtung,?,?
-67,1401,1450,N,Nordausrichtung,?,?
-68,1451,1500,N,Nordausrichtung,?,?
-69,1501,1550,N,Nordausrichtung,?,?
-70,1551,1600,N,Nordausrichtung,?,?
-71,1601,1650,N,Nordausrichtung,?,?
-72,1651,1700,N,Nordausrichtung,?,?
-73,1701,1750,N,Nordausrichtung,?,?
-74,1751,1800,N,Nordausrichtung,?,?
-75,1801,1850,N,Nordausrichtung,?,?
-76,1851,1900,N,Nordausrichtung,?,?
-77,1901,1950,N,Nordausrichtung,?,?
-78,1951,2000,N,Nordausrichtung,?,?
-79,2001,2050,N,Nordausrichtung,?,?
-80,2051,2100,N,Nordausrichtung,?,?
-81,2101,2150,N,Nordausrichtung,?,?
-82,2151,2200,N,Nordausrichtung,?,?
-83,2201,2250,N,Nordausrichtung,?,?
-84,2251,2300,N,Nordausrichtung,?,?
-85,200,250,S,Südausrichtung,?,?
-86,251,300,S,Südausrichtung,?,?
-87,301,350,S,Südausrichtung,?,?
-88,351,400,S,Südausrichtung,?,?
-89,401,450,S,Südausrichtung,?,?
-90,451,500,S,Südausrichtung,?,?
-91,501,550,S,Südausrichtung,?,?
-92,551,600,S,Südausrichtung,?,?
-93,601,650,S,Südausrichtung,?,?
-94,651,700,S,Südausrichtung,?,?
-95,701,750,S,Südausrichtung,?,?
-96,751,800,S,Südausrichtung,?,?
-97,801,850,S,Südausrichtung,?,?
-98,851,900,S,Südausrichtung,?,?
-99,901,950,S,Südausrichtung,?,?
-100,951,1000,S,Südausrichtung,?,?
-101,1001,1050,S,Südausrichtung,?,?
-102,1051,1100,S,Südausrichtung,?,?
-103,1101,1150,S,Südausrichtung,?,?
-104,1151,1200,S,Südausrichtung,?,?
-105,1201,1250,S,Südausrichtung,?,?
-106,1251,1300,S,Südausrichtung,?,?
-107,1301,1350,S,Südausrichtung,?,?
-108,1351,1400,S,Südausrichtung,?,?
-109,1401,1450,S,Südausrichtung,?,?
-110,1451,1500,S,Südausrichtung,?,?
-111,1501,1550,S,Südausrichtung,?,?
-112,1551,1600,S,Südausrichtung,?,?
-113,1601,1650,S,Südausrichtung,?,?
-114,1651,1700,S,Südausrichtung,?,?
-115,1701,1750,S,Südausrichtung,?,?
-116,1751,1800,S,Südausrichtung,?,?
-117,1801,1850,S,Südausrichtung,?,?
-118,1851,1900,S,Südausrichtung,?,?
-119,1901,1950,S,Südausrichtung,?,?
-120,1951,2000,S,Südausrichtung,?,?
-121,2001,2050,S,Südausrichtung,?,?
-122,2051,2100,S,Südausrichtung,?,?
-123,2101,2150,S,Südausrichtung,?,?
-124,2151,2200,S,Südausrichtung,?,?
-125,2201,2250,S,Südausrichtung,?,?
-126,2251,2300,S,Südausrichtung,?,?
+﻿ALTITUDE_ID,ALTITUDE_START,ALTITUDE_END,ORIENTATION,ORIENTATION_STRING_DE,ORIENTATION_STRING_FR,ORIENTATION_STRING_IT,ALT_IDENTIFIER
+1,200,250,EW,Ost- oder Westausrichtung,?,?,HL_EW_250
+2,251,300,EW,Ost- oder Westausrichtung,?,?,HL_EW_300
+3,301,350,EW,Ost- oder Westausrichtung,?,?,HL_EW_350
+4,351,400,EW,Ost- oder Westausrichtung,?,?,HL_EW_400
+5,401,450,EW,Ost- oder Westausrichtung,?,?,HL_EW_450
+6,451,500,EW,Ost- oder Westausrichtung,?,?,HL_EW_500
+7,501,550,EW,Ost- oder Westausrichtung,?,?,HL_EW_550
+8,551,600,EW,Ost- oder Westausrichtung,?,?,HL_EW_600
+9,601,650,EW,Ost- oder Westausrichtung,?,?,HL_EW_650
+10,651,700,EW,Ost- oder Westausrichtung,?,?,HL_EW_700
+11,701,750,EW,Ost- oder Westausrichtung,?,?,HL_EW_750
+12,751,800,EW,Ost- oder Westausrichtung,?,?,HL_EW_800
+13,801,850,EW,Ost- oder Westausrichtung,?,?,HL_EW_850
+14,851,900,EW,Ost- oder Westausrichtung,?,?,HL_EW_900
+15,901,950,EW,Ost- oder Westausrichtung,?,?,HL_EW_950
+16,951,1000,EW,Ost- oder Westausrichtung,?,?,HL_EW_1000
+17,1001,1050,EW,Ost- oder Westausrichtung,?,?,HL_EW_1050
+18,1051,1100,EW,Ost- oder Westausrichtung,?,?,HL_EW_1100
+19,1101,1150,EW,Ost- oder Westausrichtung,?,?,HL_EW_1150
+20,1151,1200,EW,Ost- oder Westausrichtung,?,?,HL_EW_1200
+21,1201,1250,EW,Ost- oder Westausrichtung,?,?,HL_EW_1250
+22,1251,1300,EW,Ost- oder Westausrichtung,?,?,HL_EW_1300
+23,1301,1350,EW,Ost- oder Westausrichtung,?,?,HL_EW_1350
+24,1351,1400,EW,Ost- oder Westausrichtung,?,?,HL_EW_1400
+25,1401,1450,EW,Ost- oder Westausrichtung,?,?,HL_EW_1450
+26,1451,1500,EW,Ost- oder Westausrichtung,?,?,HL_EW_1500
+27,1501,1550,EW,Ost- oder Westausrichtung,?,?,HL_EW_1550
+28,1551,1600,EW,Ost- oder Westausrichtung,?,?,HL_EW_1600
+29,1601,1650,EW,Ost- oder Westausrichtung,?,?,HL_EW_1650
+30,1651,1700,EW,Ost- oder Westausrichtung,?,?,HL_EW_1700
+31,1701,1750,EW,Ost- oder Westausrichtung,?,?,HL_EW_1750
+32,1751,1800,EW,Ost- oder Westausrichtung,?,?,HL_EW_1800
+33,1801,1850,EW,Ost- oder Westausrichtung,?,?,HL_EW_1850
+34,1851,1900,EW,Ost- oder Westausrichtung,?,?,HL_EW_1900
+35,1901,1950,EW,Ost- oder Westausrichtung,?,?,HL_EW_1950
+36,1951,2000,EW,Ost- oder Westausrichtung,?,?,HL_EW_2000
+37,2001,2050,EW,Ost- oder Westausrichtung,?,?,HL_EW_2050
+38,2051,2100,EW,Ost- oder Westausrichtung,?,?,HL_EW_2100
+39,2101,2150,EW,Ost- oder Westausrichtung,?,?,HL_EW_2150
+40,2151,2200,EW,Ost- oder Westausrichtung,?,?,HL_EW_2200
+41,2201,2250,EW,Ost- oder Westausrichtung,?,?,HL_EW_2250
+42,2251,2300,EW,Ost- oder Westausrichtung,?,?,HL_EW_2300
+43,200,250,N,Nordausrichtung,?,?,HL_N_250
+44,251,300,N,Nordausrichtung,?,?,HL_N_300
+45,301,350,N,Nordausrichtung,?,?,HL_N_350
+46,351,400,N,Nordausrichtung,?,?,HL_N_400
+47,401,450,N,Nordausrichtung,?,?,HL_N_450
+48,451,500,N,Nordausrichtung,?,?,HL_N_500
+49,501,550,N,Nordausrichtung,?,?,HL_N_550
+50,551,600,N,Nordausrichtung,?,?,HL_N_600
+51,601,650,N,Nordausrichtung,?,?,HL_N_650
+52,651,700,N,Nordausrichtung,?,?,HL_N_700
+53,701,750,N,Nordausrichtung,?,?,HL_N_750
+54,751,800,N,Nordausrichtung,?,?,HL_N_800
+55,801,850,N,Nordausrichtung,?,?,HL_N_850
+56,851,900,N,Nordausrichtung,?,?,HL_N_900
+57,901,950,N,Nordausrichtung,?,?,HL_N_950
+58,951,1000,N,Nordausrichtung,?,?,HL_N_1000
+59,1001,1050,N,Nordausrichtung,?,?,HL_N_1050
+60,1051,1100,N,Nordausrichtung,?,?,HL_N_1100
+61,1101,1150,N,Nordausrichtung,?,?,HL_N_1150
+62,1151,1200,N,Nordausrichtung,?,?,HL_N_1200
+63,1201,1250,N,Nordausrichtung,?,?,HL_N_1250
+64,1251,1300,N,Nordausrichtung,?,?,HL_N_1300
+65,1301,1350,N,Nordausrichtung,?,?,HL_N_1350
+66,1351,1400,N,Nordausrichtung,?,?,HL_N_1400
+67,1401,1450,N,Nordausrichtung,?,?,HL_N_1450
+68,1451,1500,N,Nordausrichtung,?,?,HL_N_1500
+69,1501,1550,N,Nordausrichtung,?,?,HL_N_1550
+70,1551,1600,N,Nordausrichtung,?,?,HL_N_1600
+71,1601,1650,N,Nordausrichtung,?,?,HL_N_1650
+72,1651,1700,N,Nordausrichtung,?,?,HL_N_1700
+73,1701,1750,N,Nordausrichtung,?,?,HL_N_1750
+74,1751,1800,N,Nordausrichtung,?,?,HL_N_1800
+75,1801,1850,N,Nordausrichtung,?,?,HL_N_1850
+76,1851,1900,N,Nordausrichtung,?,?,HL_N_1900
+77,1901,1950,N,Nordausrichtung,?,?,HL_N_1950
+78,1951,2000,N,Nordausrichtung,?,?,HL_N_2000
+79,2001,2050,N,Nordausrichtung,?,?,HL_N_2050
+80,2051,2100,N,Nordausrichtung,?,?,HL_N_2100
+81,2101,2150,N,Nordausrichtung,?,?,HL_N_2150
+82,2151,2200,N,Nordausrichtung,?,?,HL_N_2200
+83,2201,2250,N,Nordausrichtung,?,?,HL_N_2250
+84,2251,2300,N,Nordausrichtung,?,?,HL_N_2300
+85,200,250,S,Südausrichtung,?,?,HL_S_250
+86,251,300,S,Südausrichtung,?,?,HL_S_300
+87,301,350,S,Südausrichtung,?,?,HL_S_350
+88,351,400,S,Südausrichtung,?,?,HL_S_400
+89,401,450,S,Südausrichtung,?,?,HL_S_450
+90,451,500,S,Südausrichtung,?,?,HL_S_500
+91,501,550,S,Südausrichtung,?,?,HL_S_550
+92,551,600,S,Südausrichtung,?,?,HL_S_600
+93,601,650,S,Südausrichtung,?,?,HL_S_650
+94,651,700,S,Südausrichtung,?,?,HL_S_700
+95,701,750,S,Südausrichtung,?,?,HL_S_750
+96,751,800,S,Südausrichtung,?,?,HL_S_800
+97,801,850,S,Südausrichtung,?,?,HL_S_850
+98,851,900,S,Südausrichtung,?,?,HL_S_900
+99,901,950,S,Südausrichtung,?,?,HL_S_950
+100,951,1000,S,Südausrichtung,?,?,HL_S_1000
+101,1001,1050,S,Südausrichtung,?,?,HL_S_1050
+102,1051,1100,S,Südausrichtung,?,?,HL_S_1100
+103,1101,1150,S,Südausrichtung,?,?,HL_S_1150
+104,1151,1200,S,Südausrichtung,?,?,HL_S_1200
+105,1201,1250,S,Südausrichtung,?,?,HL_S_1250
+106,1251,1300,S,Südausrichtung,?,?,HL_S_1300
+107,1301,1350,S,Südausrichtung,?,?,HL_S_1350
+108,1351,1400,S,Südausrichtung,?,?,HL_S_1400
+109,1401,1450,S,Südausrichtung,?,?,HL_S_1450
+110,1451,1500,S,Südausrichtung,?,?,HL_S_1500
+111,1501,1550,S,Südausrichtung,?,?,HL_S_1550
+112,1551,1600,S,Südausrichtung,?,?,HL_S_1600
+113,1601,1650,S,Südausrichtung,?,?,HL_S_1650
+114,1651,1700,S,Südausrichtung,?,?,HL_S_1700
+115,1701,1750,S,Südausrichtung,?,?,HL_S_1750
+116,1751,1800,S,Südausrichtung,?,?,HL_S_1800
+117,1801,1850,S,Südausrichtung,?,?,HL_S_1850
+118,1851,1900,S,Südausrichtung,?,?,HL_S_1900
+119,1901,1950,S,Südausrichtung,?,?,HL_S_1950
+120,1951,2000,S,Südausrichtung,?,?,HL_S_2000
+121,2001,2050,S,Südausrichtung,?,?,HL_S_2050
+122,2051,2100,S,Südausrichtung,?,?,HL_S_2100
+123,2101,2150,S,Südausrichtung,?,?,HL_S_2150
+124,2151,2200,S,Südausrichtung,?,?,HL_S_2200
+125,2201,2250,S,Südausrichtung,?,?,HL_S_2250
+126,2251,2300,S,Südausrichtung,?,?,HL_S_2300

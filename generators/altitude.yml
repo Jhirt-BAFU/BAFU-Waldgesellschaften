@@ -18,7 +18,7 @@ Contributor:
   name: joshua hirt
   email: joshua.hirt@bafu.admin.ch
 Terms:
-  identifier-field: ALTITUDE_ID
+  identifier-field: ALT_IDENTIFIER
   name-field: ORIENTATION_STRING
   multilingual: True
 
